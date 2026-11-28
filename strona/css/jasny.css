@@ -237,3 +237,10 @@ html:has(body.home){background:#fff}
 /* ---------- pasek i Wybierz swój system: krawędź przycisków taka jak w hero (sama obwódka szkła, bez dodatkowej ramki) ---------- */
 .home :is(.landing-header,.site-sheet) .landing-button:is(.landing-button-primary,.landing-button-glass),
 .home main .dl-button.landing-button.landing-button-primary{border:0}
+
+/* ---------- Cena na telefonie i wąskim ekranie (jedna kolumna): wszystko na środku ---------- */
+@media (max-width:800px){
+  .home .cena .cena-copy{align-items:center;text-align:center}
+  .home .cena .cena-copy .headline,.home .cena .cena-lede{margin-left:auto;margin-right:auto}
+  .home .cena .hr-ctas-sec{align-self:stretch;justify-content:center}
+}

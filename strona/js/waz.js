@@ -479,6 +479,7 @@ void main() {
     let bx0 = 1e9, bx1 = -1e9, by0 = 1e9, by1 = -1e9;
     for(let k = 0; k < n; k++){ const x = pts[k * 3], y = pts[k * 3 + 1]; bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x); by0 = Math.min(by0, y); by1 = Math.max(by1, y); }
     bx0 -= 295; bx1 += 295; by0 -= 295; by1 += 295;
+    let cutTop = by0, cutLeft = bx0;                     /* górna i lewa krawędź rysowanego prostokąta, jeszcze bez przycięcia do ekranu */
     bx0 = Math.max(0, bx0); bx1 = Math.min(W, bx1); by0 = Math.max(0, by0); by1 = Math.min(H, by1);
     /* stan wiązki jak w komponencie: front spada wzdłuż ścieżki, po uderzeniu w LUMO rusza rozlanie (bloom, pour, run) */
     const scale = 1, bx = 0, sy = total;      /* skala jak w demie komponentu: cienki rdzeń, miękka poświata */
@@ -496,6 +497,17 @@ void main() {
       const e = clamp((el + .15) / .8, 0, 1), fill = e * e * e * (e * (e * 6 - 15) + 10); if(el <= 0) return [runFront - tg, fill]; return [1.15 * (runRange - tg) * el + 260 * el * el, fill]; };
     const [fL, gL] = pour((bx - sf.left) / scale), [fR, gR] = pour((sf.right - bx) / scale);
     const atmo = !hit ? .3 + .7 * clamp(shown / 800, 0, 1) : settled ? 1 : .3 + .7 * (1 - Math.exp(-1.3 * tau));
+    if(hit){ cutTop = Math.min(cutTop, endTop - scrollY - 470); cutLeft = Math.min(cutLeft, card.l - 150); }
+    /* telefon i tablet (do 1366 px): poświata sięga dalej niż ten prostokąt i kończyła się ostrą linią u góry i z lewej,
+       więc przy tych krawędziach płynnie ją wygaszamy. Lewej nie wygaszamy, gdy prostokąt dochodzi do brzegu ekranu. */
+    let fade = '';
+    if(W <= 1366){
+      const gora = 'linear-gradient(to bottom,transparent ' + Math.round(cutTop) + 'px,#000 ' + Math.round(cutTop + 220) + 'px)';
+      const lewa = cutLeft > 0 ? 'linear-gradient(to right,transparent ' + Math.round(cutLeft) + 'px,#000 ' + Math.round(cutLeft + Math.min(180, (W - cutLeft) * .6)) + 'px)' : '';
+      fade = lewa ? gora + ',' + lewa : gora;
+    }
+    if(canvas.dataset.fade !== fade){ canvas.dataset.fade = fade; canvas.style.maskImage = fade; canvas.style.webkitMaskImage = fade;
+      canvas.style.webkitMaskComposite = 'source-in'; canvas.style.maskComposite = 'intersect'; }   /* obie maski działają naraz */
     if(hit){ const ct = endTop - scrollY; bx0 = Math.min(bx0, Math.max(0, card.l - 150)); bx1 = Math.max(bx1, Math.min(W, card.r + 150)); by0 = Math.max(0, Math.min(by0, ct - 470)); by1 = Math.min(H, Math.max(by1, ct + card.h + 420)); }
     /* soczewka pod kursorem jak w komponencie: pozycję kursora przeliczamy na współrzędne wzdłuż wiązki */
     let lx = 0, ly = 0;
