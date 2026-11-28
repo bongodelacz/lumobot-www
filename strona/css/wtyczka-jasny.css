@@ -1,0 +1,67 @@
+/* Wspólny jasny styl podstron wtyczek (body: .sub-wtyczka-... .home): góra z logotypami usług, opisy, pytania i "Wszystkie wtyczki".
+   Czcionkę i białe tło daje css/podstrona-jasna.css. */
+[class*="sub-wtyczka-"].home .wt-page{background:#fff}
+[class*="sub-wtyczka-"].home main.st-main .wt-page .spo-wrap{display:block;padding-top:123px;padding-bottom:0}
+
+/* ---------- góra strony: link powrotu, loga usług bez tła i gradientu, tytuł i opis na środku ---------- */
+[class*="sub-wtyczka-"].home .wt-page .spo-wrap{display:flex!important;flex-direction:column;align-items:center}
+[class*="sub-wtyczka-"].home .wt-page .spo-wrap>*{align-self:stretch}
+[class*="sub-wtyczka-"].home .wt-page .vs-top{display:contents}
+[class*="sub-wtyczka-"].home .wt-page .vs-crumb{order:-2;align-self:center;margin:0 0 16px;font-size:13.5px;font-weight:500;color:#6e6e73}
+[class*="sub-wtyczka-"].home .wt-page .vs-crumb:hover{color:#000}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art{order:-1;align-self:center;display:flex;align-items:center;justify-content:center;gap:40px;width:auto;height:112px;min-height:0;margin:0 0 24px;padding:0;background:none;border-radius:0;box-shadow:none;overflow:visible}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art canvas{display:none}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art::before,[class*="sub-wtyczka-"].home .wt-page .vs-hero-art::after{content:none}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me{display:grid;place-items:center;width:80px;height:80px;padding:0;background:none;border-radius:0;box-shadow:none}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me img{width:80px;height:80px;object-fit:contain}
+/* logo Notion jest w pliku białe: na białym tle pokazujemy je w czerni */
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art img[src$="notion.svg"]{filter:brightness(0)}
+[class*="sub-wtyczka-"].home .wt-page .pg-head{display:block;margin:0;text-align:center}
+[class*="sub-wtyczka-"].home .wt-page .vs-title{margin:0;font-family:"Inter",system-ui,sans-serif;font-size:clamp(32px,3.8vw,52px);font-weight:600;line-height:1.1;letter-spacing:-.028em;text-align:center;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
+[class*="sub-wtyczka-"].home .wt-page .vs-lead{align-self:center;max-width:640px;margin:16px auto 0;font-size:clamp(16px,1.35vw,18px);font-weight:400;line-height:1.5;text-align:center;color:#51515a}
+
+/* ---------- opisy: nagłówek po lewej, treść po prawej, jak na pozostałych jasnych podstronach ---------- */
+[class*="sub-wtyczka-"].home .wt-page .wt-doc{width:100%;max-width:1032px;margin:72px auto 0;padding:0}
+[class*="sub-wtyczka-"].home .wt-page .wt-doc .wt-sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px;align-items:start;margin-top:56px;padding:0}
+[class*="sub-wtyczka-"].home .wt-page .wt-doc .wt-sec:first-child{margin-top:0}
+[class*="sub-wtyczka-"].home .wt-page .wt-sec>h2{grid-column:1;grid-row:1/span 20;margin:0;font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;letter-spacing:-.02em;color:#1d1d1f}
+[class*="sub-wtyczka-"].home .wt-page .wt-sec>:not(h2){grid-column:2;max-width:680px}
+[class*="sub-wtyczka-"].home .wt-page .wt-sec h3{font-size:16.5px;font-weight:600;color:#1d1d1f}
+[class*="sub-wtyczka-"].home .wt-page .wt-sec h2+h3{margin-top:0}
+[class*="sub-wtyczka-"].home .wt-page .wt-sec p,[class*="sub-wtyczka-"].home .wt-page .wt-sec li{font-size:16px;color:#51515a}
+[class*="sub-wtyczka-"].home .wt-page .wt-dash li::before{color:#2f62e8}
+[class*="sub-wtyczka-"].home .wt-page .wt-num li::before{color:#2f62e8}
+[class*="sub-wtyczka-"].home .wt-page .wt-links li{border-color:rgba(0,0,0,.1)}
+[class*="sub-wtyczka-"].home .wt-page .wt-links li span{color:#6e6e73}
+[class*="sub-wtyczka-"].home .wt-page .wt-links a{color:#2f62e8}
+[class*="sub-wtyczka-"].home .wt-page .wt-links a:hover{color:#2552c9}
+[class*="sub-wtyczka-"].home .wt-page .wt-links a:focus-visible{outline-color:#2f62e8}
+
+/* ---------- pytania: wygląd z jasny.css, tu tylko szerokość, odstęp i kolor akapitu ---------- */
+[class*="sub-wtyczka-"].home .wt-page .wt-faq#pytania{width:100%;max-width:1032px;margin:0 auto;padding:clamp(96px,10vw,144px) 0 0;border:0;background:none}
+[class*="sub-wtyczka-"].home .wt-faq .fq-lead{color:#51515a}
+
+/* ---------- "Wszystkie wtyczki": jasne karty bez gradientów, jak dziennik na stronie głównej ----------
+   Kolorowy kafel powtarzał tylko tytuł, który stoi też pod nim, więc go nie pokazujemy. */
+[class*="sub-wtyczka-"].home .zt{padding-top:clamp(96px,10vw,144px);padding-bottom:clamp(96px,10vw,144px)}
+[class*="sub-wtyczka-"].home .zt-h{margin:0 0 40px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-align:center;color:#1d1d1f}
+[class*="sub-wtyczka-"].home .zt-grid{gap:16px}
+[class*="sub-wtyczka-"].home .zt-card{flex-direction:column-reverse;justify-content:flex-end;gap:10px;padding:28px;border-radius:24px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f;transition:background-color .25s ease}
+[class*="sub-wtyczka-"].home .zt-card:hover{background:#eeeef1}
+[class*="sub-wtyczka-"].home .zt-card:focus-visible{outline-color:#2f62e8}
+[class*="sub-wtyczka-"].home .zt-art{display:none}
+[class*="sub-wtyczka-"].home .zt-meta{font-size:14.5px;line-height:1.55;color:#51515a}
+[class*="sub-wtyczka-"].home .zt-t{font-size:18px;color:#1d1d1f}
+[class*="sub-wtyczka-"].home .zt-card:hover .zt-t{text-decoration:none;color:#2552c9}
+
+@media (max-width:760px){
+  [class*="sub-wtyczka-"].home main.st-main .wt-page .spo-wrap{padding-top:112px}
+  [class*="sub-wtyczka-"].home .wt-page .vs-hero-art{gap:28px;height:88px}
+  [class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me,[class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me img{width:64px;height:64px}
+  [class*="sub-wtyczka-"].home .wt-page .wt-doc{margin-top:56px}
+  [class*="sub-wtyczka-"].home .wt-page .wt-doc .wt-sec{display:block;margin-top:44px}
+  [class*="sub-wtyczka-"].home .wt-page .wt-sec>h2{margin-bottom:16px}
+  [class*="sub-wtyczka-"].home .wt-page .wt-sec>h2{grid-row:auto}
+  [class*="sub-wtyczka-"].home .wt-page .wt-sec>:not(h2){grid-column:1}
+  [class*="sub-wtyczka-"].home .zt-card{padding:22px;border-radius:20px}
+}

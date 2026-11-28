@@ -1,0 +1,47 @@
+/* To, co ma tylko katalog "Wtyczki": loga u góry, karty i listy. Wspólna góra strony: css/podstrona-jasna.css.
+   Sekcję o danych na dole stylują już css/naglowki.css i css/jasny.css (jak na stronie głównej). */
+
+/* ---------- góra: cztery loga usług bez tła i gradientu, jak na podstronach wtyczek ---------- */
+.sub.sub-wtyczki.home .bn-page .vs-hero-art{display:flex;align-items:center;justify-content:center;gap:36px;height:112px}
+.sub.sub-wtyczki.home .bn-page .vs-hero-art > .pj-me{flex:none;display:grid;place-items:center;width:64px;height:64px;padding:0;background:none;border-radius:0;box-shadow:none}
+.sub.sub-wtyczki.home .bn-page .vs-hero-art > .pj-me img{width:64px;height:64px;object-fit:contain}
+
+.sub-wtyczki.home .sw-subpages{margin-top:56px;padding-bottom:0}
+.sub-wtyczki.home .sw-group{padding-top:clamp(96px,10vw,144px);padding-bottom:0}
+.sub-wtyczki.home .sw-faq{margin-top:clamp(96px,10vw,144px)}
+
+/* ---------- nagłówki grup ---------- */
+.sub-wtyczki.home .sw-group-head .eyebrow{margin:0 0 10px;color:#2f62e8}
+.sub-wtyczki.home .sw-group-head .headline{font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;color:#1d1d1f}
+.sub-wtyczki.home .sw-group-head>p,.sub-wtyczki.home .sw-app-more{color:#51515a}
+.sub-wtyczki.home .sw-app-group h3{color:#1d1d1f}
+
+/* ---------- karty: jasnoszare jak na stronie głównej ---------- */
+.sub-wtyczki.home :is(.sw-subpage-card,.sw-app-card,.sw-template-card,.sw-conn-card,.sw-skill-group,.sw-card){border:0;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f}
+.sub-wtyczki.home .sw-subpage-card:hover,.sub-wtyczki.home .sw-subpage-card:focus-visible{background:#eeeef1;box-shadow:inset 0 0 0 1px rgba(47,98,232,.45)}
+.sub-wtyczki.home .sw-subpage-card:focus-visible{outline:2px solid #2f62e8;outline-offset:3px}
+.sub-wtyczki.home .sw-subpage-card:hover .sw-subpage-arrow,.sub-wtyczki.home .sw-subpage-card:focus-visible .sw-subpage-arrow{color:#2f62e8}
+.sub-wtyczki.home :is(.sw-subpage-copy strong,.sw-app-card-copy strong,.sw-template-card h3,.sw-conn-top h3,.sw-skill-group h3,.sw-skill-list strong,.sw-card h3){color:#1d1d1f;font-weight:600}
+.sub-wtyczki.home :is(.sw-subpage-copy small,.sw-app-card-copy small,.sw-template-card p,.sw-conn-card p,.sw-skill-list span,.sw-card p,.sw-subpage-arrow,.sw-switch-label){color:#51515a}
+.sub-wtyczki.home .sw-conn-icon{background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
+.sub-wtyczki.home .sw-connect-cta{border-radius:999px;background:rgba(47,98,232,.1);color:#2552c9}
+.sub-wtyczki.home .sw-template-mark{background:rgba(47,98,232,.1);color:#2552c9}
+.sub-wtyczki.home .sw-switch-track{background:#2f62e8}
+.sub-wtyczki.home .sw-badge{border-color:rgba(0,0,0,.1);background:#fff;color:#51515a}
+.sub-wtyczki.home .sw-badge-local{color:#1d1d1f}
+.sub-wtyczki.home .sw-skill-group h3{border-bottom-color:rgba(0,0,0,.09)}
+.sub-wtyczki.home .sw-skill-list li{border-bottom-color:rgba(0,0,0,.07)}
+.sub-wtyczki.home .sw-skill-list li:last-child{border-bottom:0}
+
+/* ---------- pytania i sekcja o danych ---------- */
+.sub-wtyczki.home .sw-faq .fq-lead{color:#51515a}
+.sub-wtyczki.home main .bz{padding-top:clamp(128px,13vw,192px);padding-bottom:150px}
+
+/* loga, które w pliku są białe: na białym tle pokazujemy je w czerni */
+.sub-wtyczki.home main :is(img[src$="notion.svg"],img[src$="github.svg"],img[src$="ai-openai.svg"],img[src$="ai-opencode.svg"]){filter:brightness(0) opacity(.88)}
+
+@media (max-width:700px){
+  .sub-wtyczki.home .sw-subpages{margin-top:40px}
+  .sub.sub-wtyczki.home .bn-page .vs-hero-art{gap:24px;height:88px}
+  .sub.sub-wtyczki.home .bn-page .vs-hero-art > .pj-me,.sub.sub-wtyczki.home .bn-page .vs-hero-art > .pj-me img{width:48px;height:48px}
+}

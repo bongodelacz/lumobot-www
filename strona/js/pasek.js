@@ -265,7 +265,7 @@
    gdy otwarte jest menu albo lista języków i gdy ktoś obsługuje go klawiaturą. */
 (function(){
   const header = document.getElementById('pk');
-  const hero = document.getElementById('top') || document.querySelector('.sub.home main > .bn-page');
+  const hero = document.getElementById('top') || document.querySelector('.sub.home main > .bn-page, .sub.home main > .wt-page .vs-lead');
   if(!header || !hero || !document.body.classList.contains('home')) return;
   const ZONE = 56;                                   /* wysokość miejsca, w którym stoi pasek */
   const pop = document.getElementById('wyPop');
