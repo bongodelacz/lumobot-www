@@ -15,7 +15,9 @@
 [class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me{display:grid;place-items:center;width:80px;height:80px;padding:0;background:none;border-radius:0;box-shadow:none}
 [class*="sub-wtyczka-"].home .wt-page .vs-hero-art .pj-me img{width:80px;height:80px;object-fit:contain}
 /* logo Notion jest w pliku białe: na białym tle pokazujemy je w czerni */
-[class*="sub-wtyczka-"].home .wt-page .vs-hero-art img[src$="notion.svg"]{filter:brightness(0)}
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art img[src$="notion.svg"],[class*="sub-wtyczka-"].home .wt-page .vs-hero-art img[src$="github.svg"]{filter:brightness(0)}
+/* ikona wzorów planu ma białe linie i niebieski element: odwracamy jasność, niebieski zostaje niebieski */
+[class*="sub-wtyczka-"].home .wt-page .vs-hero-art img[src$="wzory.svg"]{filter:invert(1) hue-rotate(180deg)}
 [class*="sub-wtyczka-"].home .wt-page .pg-head{display:block;margin:0;text-align:center}
 [class*="sub-wtyczka-"].home .wt-page .vs-title{margin:0;font-family:"Inter",system-ui,sans-serif;font-size:clamp(32px,3.8vw,52px);font-weight:600;line-height:1.1;letter-spacing:-.028em;text-align:center;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
 [class*="sub-wtyczka-"].home .wt-page .vs-lead{align-self:center;max-width:640px;margin:16px auto 0;font-size:clamp(16px,1.35vw,18px);font-weight:400;line-height:1.5;text-align:center;color:#51515a}
