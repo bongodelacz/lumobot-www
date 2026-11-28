@@ -157,7 +157,7 @@ def subpage(name: str, title: str, desc: str, parts: list) -> str:
         shared = ["sekcja-pojedynki", "pytania"]     # banery .pj-art z gradientem (data-pal) 1:1 jak na głównej
     # wspólne style zawsze przed własnym css strony, żeby strona mogła je doprecyzować
     css = CSS + [c for c in shared if c not in own] + own
-    jasna = name in ("cennik", "firmy", "dokumentacja", "nowosci", "porownanie")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
+    jasna = name in ("cennik", "firmy", "dokumentacja", "nowosci", "porownanie", "status", "o-nas")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
     if jasna:
         css += ["naglowki", "jasny", "podstrona-jasna", f"{name}-jasny"]
     links = "\n".join(f'<link rel="stylesheet" href="css/{c}.css">' for c in css)
