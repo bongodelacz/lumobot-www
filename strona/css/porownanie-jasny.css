@@ -1,0 +1,26 @@
+/* To, co mają tylko Porównania. Wspólna góra strony: css/podstrona-jasna.css.
+   Gradienty z logotypami (baner u góry i kafle "jeden na jeden") zostają takie jak były. */
+
+/* ---------- baner z logotypami: stoi między linkiem powrotu a tytułem, na szerokość treści ---------- */
+.sub-porownanie.home .bn-page .vs-hero-art{align-self:stretch;width:100%;max-width:1032px;margin:0 auto 32px}
+
+/* ---------- Braki ---------- */
+.sub-porownanie.home .br-page{background:#fff}
+.sub-porownanie.home .br-page .br-row{padding-top:clamp(80px,9vw,128px)}
+.sub-porownanie.home .br-body h3{font-size:18px;color:#1d1d1f;border-top-color:rgba(0,0,0,.1)}
+.sub-porownanie.home .br-body h3:first-child{border-top:0}
+.sub-porownanie.home .br-body p{font-size:16px;color:#51515a}
+.sub-porownanie.home .br-body .wt-plan{color:#51515a}
+.sub-porownanie.home .br-body .wt-plan b{color:#2f62e8}
+.sub-porownanie.home .br-body .br-note{font-size:14.5px;color:#6e6e73;border-top-color:rgba(0,0,0,.1)}
+
+/* ---------- pytania: wygląd z jasny.css, tu tylko odstęp i linki ---------- */
+.sub-porownanie.home .br-page .br-faq{margin-top:clamp(96px,10vw,144px)}
+.sub-porownanie.home .br-faq .fq-lead{color:#51515a}
+.sub-porownanie.home .br-faq .fq-a a{color:#2f62e8}
+
+/* ---------- Porównania jeden na jeden ---------- */
+.sub-porownanie.home .zt{padding-top:clamp(96px,10vw,144px);padding-bottom:clamp(96px,10vw,144px)}
+.sub-porownanie.home .zt-h{margin:0 0 40px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-align:center;color:#1d1d1f}
+
+@media (max-width:760px){.sub-porownanie.home .bn-page .vs-hero-art{margin-bottom:24px}}
