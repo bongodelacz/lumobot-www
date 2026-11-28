@@ -1,0 +1,29 @@
+/* To, co mają tylko Firmy: oś licencji, opisy i pytania. Wspólna góra strony: css/podstrona-jasna.css. */
+.sub-firmy.home .fm-page{background:#fff}
+.sub-firmy.home .fm-page .spo-wrap{padding-top:56px;padding-bottom:clamp(96px,10vw,144px)}
+
+/* ---------- oś licencji: jak karty na stronie głównej, bez kolorowych pasków ---------- */
+.sub-firmy.home .fm-step{padding:32px 28px;border-radius:24px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f}
+.sub-firmy.home .fm-step::before{content:none}
+.sub-firmy.home .fm-step-on{background:#eef2fd;box-shadow:inset 0 0 0 1px rgba(47,98,232,.35)}
+.sub-firmy.home .fm-when{font-size:16px;color:#2f62e8}
+.sub-firmy.home .fm-price{margin-top:8px;font-size:clamp(28px,3.2vw,40px);font-weight:600;color:#1d1d1f}
+.sub-firmy.home .fm-step p{font-size:15px;color:#51515a}
+
+/* ---------- opisy: licencja, dane firmy, serwer ---------- */
+.sub-firmy.home .fm-page .wt-doc{margin-top:clamp(96px,10vw,144px);padding-top:0;padding-bottom:0}
+.sub-firmy.home .fm-page .wt-doc .wt-sec{margin-top:56px;padding-top:0;padding-bottom:0}
+.sub-firmy.home .fm-page .wt-doc .wt-sec:first-child{margin-top:0}
+.sub-firmy.home .fm-page .wt-sec h2{font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;letter-spacing:-.02em;color:#1d1d1f}
+.sub-firmy.home .fm-page .wt-sec h3{font-size:16.5px;font-weight:600;color:#1d1d1f}
+.sub-firmy.home .fm-page .wt-sec p,.sub-firmy.home .fm-page .wt-sec li{font-size:16px;color:#51515a}
+.sub-firmy.home .fm-page .wt-sec li::before{color:#2f62e8}
+.sub-firmy.home .fm-link{color:#2f62e8}
+.sub-firmy.home .fm-link:hover{opacity:1;color:#2552c9}
+.sub-firmy.home .fm-link:focus-visible{outline-color:#2f62e8}
+
+/* ---------- pytania: wygląd z jasny.css, tu tylko odstęp i kolor akapitu ---------- */
+.sub-firmy.home .wt-faq#pytania{margin-top:0;padding:clamp(96px,10vw,144px) 0 0;border:0;background:none}
+.sub-firmy.home .wt-faq .fq-lead{color:#51515a}
+
+@media (max-width:700px){.sub-firmy.home .fm-page .spo-wrap{padding-top:40px}}

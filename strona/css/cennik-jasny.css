@@ -1,0 +1,50 @@
+/* To, co ma tylko Cennik: przełącznik, karty planów, tabela, serwery i licencja. Wspólna góra strony: css/podstrona-jasna.css. */
+
+/* ---------- przełącznik Prywatnie / Firma: wybrana zakładka jak niebieski przycisk ze strony głównej ---------- */
+.sub-cennik.home .sc-plans{padding-top:56px;padding-bottom:0}
+.sub-cennik.home .sc-top-bar{margin-bottom:40px}
+.sub-cennik.home .sc-tabs{background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
+.sub-cennik.home .sc-tab{font-size:15px;color:#51515a}
+.sub-cennik.home .sc-tab:hover{background:rgba(0,0,0,.05);color:#000}
+.sub-cennik.home .sc-tab:focus-visible{outline-color:#2f62e8}
+.sub-cennik.home .sc-tab[aria-selected="true"]{color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.03) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(47,98,232,.84),rgba(37,84,214,.9));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px rgba(37,84,214,.28),0 10px 24px -10px rgba(47,98,232,.65)}
+
+/* ---------- karty planów: jak karty na stronie głównej, bez kolorowych pasków ---------- */
+.sub-cennik.home .sc-plan{padding:32px 28px;border-radius:24px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f}
+.sub-cennik.home .sc-plan::before{content:none}
+.sub-cennik.home .sc-plan-label{font-size:16px;color:#2f62e8}
+.sub-cennik.home .sc-price{font-weight:600;color:#1d1d1f}
+.sub-cennik.home .sc-price-long{font-size:clamp(20px,2vw,26px);line-height:1.2}
+.sub-cennik.home .sc-plan-lede{font-size:15px;color:#51515a}
+.sub-cennik.home .sc-plan ul{border-top-color:rgba(0,0,0,.09)}
+.sub-cennik.home .sc-plan li{font-size:14.5px;color:#51515a}
+.sub-cennik.home .sc-plan li::before{background:#2f62e8}
+.sub-cennik.home .sc-plan-actions .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:0;border-radius:999px;font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.03) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(47,98,232,.84),rgba(37,84,214,.9));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px rgba(37,84,214,.28),0 10px 24px -10px rgba(47,98,232,.65)}
+.sub-cennik.home .sc-plan-actions .btn:hover{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(41,89,218,.88),rgba(31,73,194,.94))}
+
+/* ---------- porównanie funkcji, serwery i licencja ---------- */
+.sub-cennik.home .sc-matrix{padding-top:clamp(96px,10vw,144px);padding-bottom:0}
+.sub-cennik.home .sc-section-head{margin-bottom:40px;text-align:center}
+.sub-cennik.home .sc-section-head .headline{margin:0;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;color:#1d1d1f}
+.sub-cennik.home .sc-table th,.sub-cennik.home .sc-table td,.sub-cennik.home .sc-table tr{border-bottom-color:rgba(0,0,0,.1)}
+.sub-cennik.home .sc-table th,.sub-cennik.home .sc-table td{font-size:15px}
+.sub-cennik.home .sc-table thead th{font-size:13px;color:#6e6e73}
+.sub-cennik.home .sc-table tbody th{color:#1d1d1f}
+.sub-cennik.home .sc-table tbody td{color:#51515a}
+.sub-cennik.home .sc-table tbody td::before{color:#6e6e73}
+.sub-cennik.home .wt-doc{padding-top:clamp(96px,10vw,144px);padding-bottom:clamp(96px,10vw,144px)}
+.sub-cennik.home .wt-sec h2{font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;color:#1d1d1f}
+.sub-cennik.home .wt-sec p{font-size:16px;color:#51515a}
+.sub-cennik.home .sc-link{color:#2f62e8}
+.sub-cennik.home .sc-link:hover{color:#2552c9}
+.sub-cennik.home .sc-link:focus-visible{outline-color:#2f62e8}
+
+@media (max-width:700px){
+  .sub-cennik.home .sc-plans{padding-top:40px}
+}
+
+.sub-cennik.home .wt-doc .wt-sec{margin-top:56px;padding-top:0;padding-bottom:0}
+.sub-cennik.home .wt-doc .wt-sec:first-child{margin-top:0}

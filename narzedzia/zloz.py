@@ -51,7 +51,7 @@ PAGES = {
     "status": ("Status LumoBota", "Wersja aplikacji i usługi, z których korzysta LumoBot. Aplikacja działa na twoim komputerze.", ["vs-styl", "baner-status", "strona-status"]),
     "dokumentacja": ("Dokumentacja LumoBota", "Instalacja, pierwsze zadanie, zespół z Liderem, modele, wtyczki i bezpieczeństwo.", ["vs-styl", "baner-dokumentacja", "strona-dokumentacja"]),
     "o-nas": ("O nas | LumoBot", "Kim jesteśmy i gdzie znajdziesz dokumentację, aktualizacje, porównania i status LumoBota.", ["vs-styl", "baner-o-nas", "strona-o-nas", "karty-onas"]),
-    "cennik": ("Cennik LumoBota: 0 zł", "LumoBot kosztuje 0 zł. Płacisz tylko za plan AI, który już masz, albo nic przy modelu lokalnym.", ["vs-styl", "baner-cennik", "strona-cennik", "bezpieczenstwo"]),
+    "cennik": ("Cennik LumoBota: 0 zł", "LumoBot kosztuje 0 zł. Płacisz tylko za plan AI, który już masz, albo nic przy modelu lokalnym.", ["vs-styl", "baner-cennik", "strona-cennik"]),
     "nowosc-gotowe-znaczy-sprawdzone": ('Gotowe znaczy sprawdzone', 'Agent AI potrafi napisać „zrobione” po każdym zadaniu. LumoBot nie pisze tego słowa, dopóki ktoś inny niż autor nie sprawdzi wyniku.', ["vs-styl", "baner-nowosc-gotowe-znaczy-sprawdzone", "strona-nowosc-gotowe-znaczy-sprawdzone", "karty-artykuly"]),
     "nowosc-haslo-zostaje-u-ciebie": ('Agent nie musi znać twojego hasła', 'Żeby agent coś zrobił na twoim koncie, nie musi wiedzieć, jak się do niego logujesz. W LumoBocie hasło wpisujesz ty, a agent pracuje dopiero na gotowej sesji.', ["vs-styl", "baner-nowosc-haslo-zostaje-u-ciebie", "strona-nowosc-haslo-zostaje-u-ciebie", "karty-artykuly"]),
     "nowosc-zespol-nie-solista": ('Jeden agent to za mało', 'Jeden model, który planuje, pisze, buduje i sam się ocenia, przypomina firmę zatrudniającą jedną osobę. LumoBot dzieli tę pracę na role.', ["vs-styl", "baner-nowosc-zespol-nie-solista", "strona-nowosc-zespol-nie-solista", "karty-artykuly"]),
@@ -157,6 +157,9 @@ def subpage(name: str, title: str, desc: str, parts: list) -> str:
         shared = ["sekcja-pojedynki", "pytania"]     # banery .pj-art z gradientem (data-pal) 1:1 jak na głównej
     # wspólne style zawsze przed własnym css strony, żeby strona mogła je doprecyzować
     css = CSS + [c for c in shared if c not in own] + own
+    jasna = name in ("cennik", "firmy", "dokumentacja")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
+    if jasna:
+        css += ["naglowki", "jasny", "podstrona-jasna", f"{name}-jasny"]
     links = "\n".join(f'<link rel="stylesheet" href="css/{c}.css">' for c in css)
     body = "\n".join(f"<!--#include czesci/{p}.html-->" for p in parts)
     return f"""<!doctype html>
@@ -176,7 +179,7 @@ def subpage(name: str, title: str, desc: str, parts: list) -> str:
 <link rel="stylesheet" href="faces.css">
 <script>if(/[?&]statycznie/.test(location.search)) document.documentElement.classList.add('static');</script>
 </head>
-<body class="sub sub-{name}">
+<body class="sub sub-{name}{' home' if jasna else ''}">
 <!--#include czesci/pasek.html-->
 <main id="tresc" class="st-main">
 {body}
