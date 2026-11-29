@@ -196,3 +196,6 @@
   .home main .fq-title .h-logo{order:-1;flex:none;width:68px;height:68px;margin:0 0 18px}
   .home .fq-head .fq-lead{max-width:420px;margin:16px auto 0}
 }
+
+/* Cena: dopisek o licencji drobnym drukiem pod przyciskami */
+.home .cena .cena-licencja{margin:4px 0 0;max-width:520px;font-size:12.5px;line-height:1.5;color:#6e6e73}

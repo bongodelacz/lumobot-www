@@ -227,3 +227,7 @@ html.static .dl-peek,html.static .dl-pull-hint{display:none}
 
 /* trochę więcej miejsca nad treścią stopki (logo, tekst i kolumny linków) */
 .dl .dl-main{padding-top:var(--s6)}
+
+/* piąta kolumna "Prawne": na szerokim ekranie wszystkie w jednym rzędzie, na średnim po trzy (na telefonie zostają po dwie) */
+@media (min-width:1101px){.dl .dl-main{grid-template-columns:minmax(240px,.62fr) minmax(0,1.88fr)}.dl .dl-cols{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:20px}}
+@media (min-width:601px) and (max-width:1100px){.dl .dl-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}

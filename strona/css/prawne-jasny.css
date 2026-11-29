@@ -1,0 +1,11 @@
+/* Wspólny styl stron prawnych: Regulamin, Polityka prywatności, Warunki świadczenia usług.
+   Czcionkę, białe tło i górę strony z logotypem daje css/podstrona-jasna.css. */
+.sub.home main > .pr-doc{max-width:728px;margin:0 auto;padding:64px 24px clamp(96px,10vw,144px)}
+.sub.home .pr-uwaga{margin:0;padding:16px 20px;border-radius:16px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);font-size:14.5px;line-height:1.55;color:#51515a}
+.sub.home .pr-doc h2{margin:44px 0 12px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:#1d1d1f}
+.sub.home .pr-doc p{margin:0;font-size:16px;line-height:1.7;color:#51515a}
+.sub.home .pr-doc p + p{margin-top:14px}
+.sub.home .pr-doc a{color:#2f62e8;text-decoration:underline;text-underline-offset:3px}
+.sub.home .pr-doc a:hover{color:#2552c9}
+.sub.home .pr-doc a:focus-visible{outline:2px solid #2f62e8;outline-offset:3px;border-radius:4px}
+@media (max-width:600px){.sub.home main > .pr-doc{padding-top:48px;padding-left:16px;padding-right:16px}}

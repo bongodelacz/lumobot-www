@@ -755,7 +755,7 @@
 <section class="dz" id="dziennik" aria-labelledby="dzTitle">
   <div class="wrap">
     <h2 class="display dz-h" id="dzTitle">Z dziennika LumoBota</h2>
-    <p class="dz-lead">Dlaczego LumoBot działa tak, a nie inaczej. Krótkie teksty o tym, jak budujemy zespół agentów.</p>
+    <p class="dz-lead">Dlaczego LumoBot działa tak, a nie inaczej. Zobacz krótkie artykuły o tym, jak budujemy zespół agentów.</p>
     <a class="dz-hero" href="nowosc-gotowe-znaczy-sprawdzone/" data-pal="lagoon" data-seed="0">
       <span class="dz-pill">Najnowsze · 18 listopada 2026</span>
       <span class="dz-bottom">
@@ -797,57 +797,6 @@
 })();
 </script>
 
-<section id="pytania" class="light">
-  <div class="wrap fq-grid">
-    <div class="fq-head">
-      <h2 class="title fq-title">Pytania<span class="h-logo" aria-hidden="true"></span></h2>
-      <p class="fq-lead">Zlecasz cel, a LumoBot pracuje, aż sprawdzenie przejdzie. Twoje pliki zostają na twoim komputerze, a aplikacja kosztuje 0 zł.</p>
-    </div>
-    <div class="fq-list">
-      <details class="fq-item">
-        <summary class="fq-q"><span>Dlaczego LumoBot nie mówi "gotowe", dopóki nie sprawdzi?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Zadanie kończy polecenie sprawdzające, na przykład test, albo osobny agent sprawdzający. Samo zdanie agenta nie wystarcza. Dostajesz wynik, który już przeszedł kontrolę.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Ile naprawdę kosztuje LumoBot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Aplikacja kosztuje 0 zł. Płacisz tylko za plan AI lub klucz, który już masz, a przy modelach lokalnych (Ollama, LM Studio) nie płacisz wcale. Nie płacisz drugi raz za to samo.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Co się stanie, gdy agent coś zepsuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Każde zadanie pracuje na osobnej gałęzi git z punktami powrotu, więc wracasz do dobrego stanu. LumoBot niczego nie publikuje sam. Sterowanie komputerem jest domyślnie wyłączone.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Gdzie zostają moje pliki i hasła?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Na twoim komputerze. Projekt leży w lokalnym folderze, a hasła są szyfrowane lokalnie i nie trafiają do modelu. Przy modelu lokalnym treść zadania nie opuszcza komputera.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Z jakimi modelami działa LumoBot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Z 14 dostawcami i 158 modelami: Claude, ChatGPT i Codex, Gemini, Mistral, OpenRouter, Cursor, OpenCode i innymi. Lokalnie z Ollamą i LM Studio, bez klucza. Wybierasz sam.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Jak LumoBot pracuje jako zespół?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Lider dzieli zadanie na części i przydziela je specjalistom. Autor i sprawdzający mogą być osobnymi agentami. Całą rozmowę widzisz na kanale zespołu i możesz się wtrącić.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Czy mogę mówić do LumoBota po polsku?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Tak. Rozmawiasz głosem prosto z wyspy, małego panelu na pulpicie, i wybierasz jeden z pięciu głosów. Na wyspie widzisz też pytania i wyniki.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Co robi Neuro?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>To mała sieć, która uczy się na twoich zakończonych zadaniach i szacuje szansę dojścia do celu. Po dwóch niskich ocenach, gdy ma co najmniej 60 przykładów, może zahamować agenta, zanim spali tokeny.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Czym LumoBot różni się od Grok Bota i Claude Cowork?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>W LumoBocie sam wybierasz dostawcę i model, możesz pracować na modelu lokalnym, a aplikacja kosztuje 0 zł. Grok Bot sam wybiera model, pracuje na wspólnym komputerze w chmurze i jest w planach X od 30 USD miesięcznie. Cowork działa na modelach Claude w chmurze Anthropic i wymaga płatnego planu Claude od 20 USD miesięcznie. Oba za to pracują dalej po zamknięciu laptopa, czego LumoBot na twoim komputerze nie robi.</p></div>
-      </details>
-      <details class="fq-item">
-        <summary class="fq-q"><span>Czym LumoBot różni się od OpenBota, Manusa i Devina?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>OpenBot jest najbliżej LumoBota: też działa na twoim komputerze, korzysta z planów, które już masz, i ma lead agenta. Jest darmowy do użytku osobistego, a do pracy potrzebuje licencji od 10 EUR miesięcznie (bezpłatnie do 1 grudnia 2026). Manus planuje każdy krok w swojej chmurze i liczy pracę w kredytach: Free daje 300 kredytów dziennie, Pro kosztuje 20 USD. Devin to narzędzie do programowania z aplikacją na komputer i pracą w chmurze: ma darmowy plan z małym limitem, a Pro kosztuje 20 USD miesięcznie. Z Manusem i Devinem nie użyjesz modelu lokalnego jako agenta w zwykłych planach, a w LumoBocie tak.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
 <!-- ================= CENA: Metallic Paint ================= -->
 <section class="cena" id="cena" aria-labelledby="cenaTitle">
   <div class="wrap cena-wrap">
@@ -858,7 +807,7 @@
 
     <div class="cena-copy">
       <h2 class="headline" id="cenaTitle">LumoBot nic nie kosztuje</h2>
-      <p class="cena-lede">Płacisz tylko za plan AI, który już masz, a przy modelach lokalnych nie płacisz wcale.</p>
+      <p class="cena-lede">Płacisz tylko za plan AI, który już masz, a z modeli lokalnych korzystaj za darmo.</p>
       <div class="hr-ctas hr-ctas-sec">
         <div class="hr-dd">
           <div class="hr-split">
@@ -873,12 +822,58 @@
         </div>
         <a class="hr-try" href="cennik/"><span>Zobacz cennik: 0 zł</span><svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true"><path d="M3 7h8m0 0L7.5 3.5M11 7l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
+      <p class="cena-licencja">Od 31 grudnia 2026 będzie wymagana licencja dla komercyjnego użytku.</p>
     </div>
   </div>
 </section>
+
+<section id="pytania" class="light">
+  <div class="wrap fq-grid">
+    <div class="fq-head">
+      <h2 class="title fq-title">Pytania<span class="h-logo" aria-hidden="true"></span></h2>
+      <p class="fq-lead">Zobacz najczęściej zadawane pytania i dowiedz się więcej o LumoBot.</p>
+    </div>
+    <div class="fq-list">
+      <details class="fq-item">
+        <summary class="fq-q"><span>Czym jest Lumobot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Lumobot to aplikacja, w której agenci AI wykonują zadania na Twoim komputerze: w plikach, przeglądarce, poczcie i serwisach, a ich wynik ocenia osobny sprawdzający.</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Czy LumoBot ma własne AI i ile to kosztuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Nie. Lumobot nie ma własnego modelu AI – to ty podłączasz własne konto, klucz API lub model lokalny (np. Ollama, LM Studio) i płacisz bezpośrednio dostawcy AI. Sama aplikacja jest zawsze za 0 zł do użytku prywatnego i niekomercyjnego oraz za 0 zł dla firm do 30 grudnia 2026 roku (od 31 grudnia 2026 roku planowana jest licencja komercyjna, cena zostanie podana wcześniej).</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Co się stanie, gdy agent coś zepsuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Każde zadanie pracuje na osobnej gałęzi git z punktami powrotu, więc wracasz do dobrego stanu. LumoBot niczego nie publikuje sam, a sterowanie komputerem jest domyślnie wyłączone.</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Czy moje pliki i hasła są bezpieczne?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Tak. Pliki zostają na Twoim dysku, a agent nigdy nie zna haseł (logujesz się sam, przez 1Password/Bitwarden lub wtyczkę, a przy Captchy dostajesz okno). Wysłanie maila, usuwanie lub zmiana kosztów/bezpieczeństwa wymaga Twojej zgody, a zadanie możesz cofnąć jednym kliknięciem.</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Z jakimi modelami działa LumoBot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Lumobot działa z 14 dostawcami i 158 modelami: Claude, ChatGPT i Codex, Gemini, Mistral, OpenRouter, Cursor, OpenCode i innymi. Lokalnie z Ollamą i LM Studio, bez klucza. Wybierasz sam.</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Jak działa zespół agentów, Tablica i Terminarz?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Prowadzący dzieli pracę między pomocników (nawet na różnych AI) i scala wynik. Tablica układa cel w kolejne kroki, Terminarz uruchamia zadania o wybranej porze lub cyklicznie, a Strażnicy reagują na zdarzenia (np. nowy film na YouTube, mail czy zmiana ceny).</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Czy mogę mówić do LumoBota i jak działa głos?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>Tak – Lumobot obsługuje rozmowę głosową, dyktowanie (po polsku i angielsku, także offline) oraz czytanie odpowiedzi głosami.</p></div>
+      </details>
+      <details class="fq-item">
+        <summary class="fq-q"><span>Co robi Neuro?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>To mała sieć, która uczy się na twoich zakończonych zadaniach i szacuje szansę dojścia do celu. Po dwóch niskich ocenach, gdy ma co najmniej 60 przykładów, może zahamować agenta, zanim spali tokeny.</p></div>
+      </details>
+    
+    </div>
+  </div>
+</section>
+
 <section id="pobierz" class="dl-section" aria-labelledby="downloadHeading">
   <div class="wrap dl-wrap">
-    <header class="dl-head"><h2 class="headline" id="downloadHeading">Wybierz swój system</h2><p>Sprawdź dostępność instalatora dla swojego urządzenia.</p></header>
+    <header class="dl-head"><h2 class="headline" id="downloadHeading">Gotowy, żeby sprawdzić LumoBota?</h2><p>Sprawdź dostępność instalatora dla swojego urządzenia.</p></header>
     <div class="dl-platforms">
     <article class="dl-card" data-platform="windows">
       <img class="dl-os" src="img/systemy/windows.svg" alt="" width="48" height="48">
@@ -969,6 +964,12 @@
           <a href="nowosc-haslo-zostaje-u-ciebie/">Agent nie zna twojego hasła</a>
           <a href="nowosc-zespol-nie-solista/">Jeden agent to za mało</a>
           <a href="nowosc-twoj-plan-nasz-program/">Płacisz za AI raz</a>
+        </div>
+        <div class="dl-col">
+          <h2>Prawne</h2>
+          <a href="regulamin/">Regulamin</a>
+          <a href="polityka-prywatnosci/">Polityka prywatności</a>
+          <a href="warunki-uslug/">Warunki świadczenia usług</a>
         </div>
       </nav>
     </div>
