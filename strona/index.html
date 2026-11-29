@@ -751,51 +751,37 @@
   document.readyState === 'complete' ? run() : addEventListener('load', run);
 })();
 </script>
-<!-- ================= DZIENNIK: najnowsze artykuły, gradient jak w menu (sekcja-dziennik) ================= -->
+<!-- ================= DZIENNIK: najnowsze artykuły (sekcja-dziennik) ================= -->
 <section class="dz" id="dziennik" aria-labelledby="dzTitle">
   <div class="wrap">
     <h2 class="display dz-h" id="dzTitle">Z dziennika LumoBota</h2>
     <p class="dz-lead">Dlaczego LumoBot działa tak, a nie inaczej. Zobacz krótkie artykuły o tym, jak budujemy zespół agentów.</p>
-    <a class="dz-hero" href="nowosc-gotowe-znaczy-sprawdzone/" data-pal="lagoon" data-seed="0">
+    <div class="dz-hero">
       <span class="dz-pill">Najnowsze · 18 listopada 2026</span>
-      <span class="dz-bottom">
-        <span class="dz-txt">
-          <b>Gotowe znaczy sprawdzone</b>
-          <small>Zadanie kończy test albo osobny sprawdzający, a nie samo zdanie agenta.</small>
-        </span>
-        <span class="dz-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </span>
-    </a>
-    <div class="pj-grid dz-pj-grid">
-      <a class="pj-card" href="nowosc-haslo-zostaje-u-ciebie/">
-        <span class="pj-art" data-pal="ocean" data-seed="20"></span>
-        <span class="pj-txt"><b>Agent nie musi znać twojego hasła</b><small>Hasła są szyfrowane i nie trafiają do modelu.</small></span>
-        <span class="pj-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="pj-card" href="nowosc-zespol-nie-solista/">
-        <span class="pj-art" data-pal="rose" data-seed="5"></span>
-        <span class="pj-txt"><b>Jeden agent to za mało</b><small>Lider dzieli zadanie, a specjaliści robią części.</small></span>
-        <span class="pj-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="pj-card" href="nowosc-twoj-plan-nasz-program/">
-        <span class="pj-art" data-pal="ember" data-seed="15"></span>
-        <span class="pj-txt"><b>Płacisz za AI raz, nie dwa razy</b><small>Podłączasz plan, który już masz, a LumoBot nic nie dolicza.</small></span>
-        <span class="pj-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+      <h3 id="dz-karta-1">Gotowe znaczy sprawdzone</h3>
+      <p>Zadanie kończy test albo osobny sprawdzający, a nie samo zdanie agenta.</p>
+      <a class="dz-btn" href="nowosc-gotowe-znaczy-sprawdzone/" aria-describedby="dz-karta-1"><span>Przejdź</span><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="dz-grid">
+      <div class="dz-card">
+        <span class="dz-meta">Bezpieczeństwo · 17 listopada 2026</span>
+        <h3 id="dz-karta-2">Agent nie musi znać twojego hasła</h3>
+        <a class="dz-btn" href="nowosc-haslo-zostaje-u-ciebie/" aria-describedby="dz-karta-2"><span>Przejdź</span><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="dz-card">
+        <span class="dz-meta">Jak pracujemy · 16 listopada 2026</span>
+        <h3 id="dz-karta-3">Jeden agent to za mało</h3>
+        <a class="dz-btn" href="nowosc-zespol-nie-solista/" aria-describedby="dz-karta-3"><span>Przejdź</span><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="dz-card">
+        <span class="dz-meta">Ceny · 15 listopada 2026</span>
+        <h3 id="dz-karta-4">Płacisz za AI raz, nie dwa razy</h3>
+        <a class="dz-btn" href="nowosc-twoj-plan-nasz-program/" aria-describedby="dz-karta-4"><span>Przejdź</span><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
     </div>
     <a class="dz-all" href="nowosci/">Wszystkie nowości ›</a>
   </div>
 </section>
-<script>
-/* gradient dziennika: ten sam Grainient co w menu paska i pojedynkach, rusza się tylko na ekranie */
-(function(){
-  const run = () => { if(!window.lumoGrain) return;
-    document.querySelectorAll('#dziennik [data-pal]').forEach(box => { let seen = false;
-      new IntersectionObserver(es => { seen = es[0].isIntersecting; if(seen) window.lumoGrain.wake(); }).observe(box);
-      window.lumoGrain.add(box, () => seen, +box.dataset.seed, box.dataset.pal); }); };
-  document.readyState === 'complete' ? run() : addEventListener('load', run);
-})();
-</script>
 
 <!-- ================= CENA: Metallic Paint ================= -->
 <section class="cena" id="cena" aria-labelledby="cenaTitle">
