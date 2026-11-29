@@ -9,7 +9,7 @@
 <meta property="og:title" content="Agent nie musi znać twojego hasła">
 <meta property="og:description" content="Żeby agent coś zrobił na twoim koncie, nie musi wiedzieć, jak się do niego logujesz. W LumoBocie hasło wpisujesz ty, a agent pracuje dopiero na gotowej sesji.">
 <meta property="og:image" content="img/og.png">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/app.png">
 <script>if(location.protocol!=="file:")document.write('<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>')</script>
 <link rel="stylesheet" href="css/baza.css?v=1795096443">
@@ -25,11 +25,15 @@
 <link rel="stylesheet" href="css/artykul.css?v=1795096480">
 <link rel="stylesheet" href="css/sekcja-pojedynki.css?v=1795122968">
 <link rel="stylesheet" href="css/pytania.css?v=1795107123">
+<link rel="stylesheet" href="css/naglowki.css">
+<link rel="stylesheet" href="css/jasny.css">
+<link rel="stylesheet" href="css/podstrona-jasna.css">
+<link rel="stylesheet" href="css/ai-jasny.css">
 <link rel="stylesheet" href="faces.css">
 <script>if(location.protocol==="file:")document.write('<script src="js/maski.js?v=1795383163"><\/script><link rel="stylesheet" href="css/font-plik.css?v=1795383163">')</script>
 <script>if(/[?&]statycznie/.test(location.search)) document.documentElement.classList.add('static');</script>
 </head>
-<body class="sub sub-nowosc-haslo-zostaje-u-ciebie">
+<body class="sub sub-nowosc-haslo-zostaje-u-ciebie home">
 <header class="landing-header" id="pk" data-enter="header">
   <a class="landing-brand" href="./" aria-label="LumoBot, strona główna">
     <span class="landing-brand-logo" aria-hidden="true">
@@ -55,6 +59,15 @@
                 <a class="site-panel-intro-cta" href="ai/">Wszystkie teksty<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg></a>
               </div>
               <ul class="site-panel-body site-panel-plugins">
+                <li>
+                  <a href="ai/" class="site-panel-plugin">
+                    <span class="site-panel-plugin-mark" data-grain-pal="forest" aria-hidden="true"><svg class="site-panel-resource-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></span>
+                    <span class="site-panel-row-copy">
+                      <span class="site-panel-row-title" dir="auto">Świat AI</span>
+                      <span class="site-panel-meta">Artykuły o pracy z AI</span>
+                    </span>
+                  </a>
+                </li>
                 <li>
                   <a href="nowosc-gotowe-znaczy-sprawdzone/" class="site-panel-plugin">
                     <span class="site-panel-plugin-mark" data-grain-pal="lagoon" aria-hidden="true"><svg class="site-panel-resource-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
@@ -97,15 +110,6 @@
                     <span class="site-panel-row-copy">
                       <span class="site-panel-row-title" dir="auto">W co wierzymy</span>
                       <span class="site-panel-meta">Zasady LumoBota</span>
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="ai/" class="site-panel-plugin">
-                    <span class="site-panel-plugin-mark" data-grain-pal="forest" aria-hidden="true"><svg class="site-panel-resource-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></span>
-                    <span class="site-panel-row-copy">
-                      <span class="site-panel-row-title" dir="auto">Wszystkie teksty</span>
-                      <span class="site-panel-meta">Artykuły o pracy z AI</span>
                     </span>
                   </a>
                 </li>

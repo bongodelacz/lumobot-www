@@ -1,0 +1,80 @@
+/* Wspólny jasny styl sześciu porównań (body: .sub-vs-... .home). Czcionkę i białe tło daje css/podstrona-jasna.css.
+   Karty "Inne porównania" mają ten sam wygląd co na stronie głównej (css/jasny.css, css/naglowki.css). */
+[class*="sub-vs-"].home .vs-page{background:#fff;padding-top:0}
+
+/* ---------- góra: link powrotu, oba logotypy bez tła i gradientu, tytuł i opisy na środku ----------
+   Selektory z main.st-main nadpisują układ w dwóch kolumnach ze strona-porownanie.css. */
+[class*="sub-vs-"].home main.st-main .vs-page .spo-wrap.wrap{display:flex;flex-direction:column;align-items:stretch;max-width:1080px;padding-top:123px;padding-bottom:0}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-top{display:contents}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-crumb{order:-2;align-self:center;margin:0 0 16px;font-size:13.5px;font-weight:500;color:#6e6e73}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-crumb:hover{color:#000}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art{order:-1;align-self:center;display:flex;align-items:center;justify-content:center;gap:32px;width:auto;height:112px;min-height:0;margin:0 0 24px;padding:0;background:none;border-radius:0;box-shadow:none;overflow:visible}
+[class*="sub-vs-"].home .vs-page .vs-hero-art canvas{display:none}
+[class*="sub-vs-"].home .vs-page .vs-hero-art::before,[class*="sub-vs-"].home .vs-page .vs-hero-art::after{content:none}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art :is(.pj-me,.pj-rv){display:grid;place-items:center;width:88px;height:88px;padding:0;background:none;border-radius:0;box-shadow:none}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art .pj-me img{width:88px;height:88px;object-fit:contain}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art .pj-rv img{width:72px;height:72px;object-fit:contain;border-radius:0}
+[class*="sub-vs-"].home .vs-page .vs-hero-art em{font-size:16px;font-style:normal;font-weight:600;color:#6e6e73}
+/* loga rywali są w plikach białe: na białym tle odwracamy je na ciemne */
+[class*="sub-vs-"].home .vs-page :is(.vs-hero-art .pj-rv img,.vs-t2-line.is-rv .vs-t2-who img){filter:invert(1)}
+[class*="sub-vs-"].home .vs-page .pg-head{display:block;margin:0;text-align:center}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-title{max-width:none;margin:0;font-family:"Inter",system-ui,sans-serif;font-size:clamp(32px,3.8vw,52px);font-weight:600;line-height:1.1;letter-spacing:-.028em;text-align:center;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-kicker{align-self:center;margin:16px auto 0;font-size:clamp(18px,1.7vw,21px);font-weight:500;letter-spacing:-.015em;text-align:center;color:#1d1d1f}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-lead{align-self:center;max-width:720px;margin:12px auto 0;font-size:clamp(16px,1.35vw,18px);font-weight:400;line-height:1.5;text-align:center;color:#51515a}
+[class*="sub-vs-"].home .vs-page .spo-meta{align-self:center;max-width:720px;margin:16px auto 0;font-size:13.5px;text-align:center;color:#6e6e73}
+[class*="sub-vs-"].home .vs-page .vs-src-link:hover{color:#2552c9}
+[class*="sub-vs-"].home .vs-page .vs-src-link:focus-visible{outline-color:#2f62e8}
+
+/* ---------- nagłówki sekcji ---------- */
+[class*="sub-vs-"].home main.st-main .vs-page :is(.vs-glance-title,.vs-t2-title){margin:0 0 24px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-align:center;color:#1d1d1f}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-glance{margin-top:clamp(72px,8vw,104px)}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-tab2{margin-top:clamp(96px,10vw,144px)}
+[class*="sub-vs-"].home main.st-main .vs-page .vs-t2-title{margin-bottom:0}
+[class*="sub-vs-"].home .vs-page .vs-t2-lead{margin:16px auto 48px;font-size:clamp(15.5px,1.25vw,17px);line-height:1.5;text-align:center;color:#51515a}
+
+/* ---------- "W skrócie" i fakty: karty jak na stronie głównej ---------- */
+[class*="sub-vs-"].home .vs-page .vs-glance-card{background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);border-radius:24px}
+[class*="sub-vs-"].home .vs-page .vs-glance-label{font-size:15px;font-weight:600;color:#2f62e8}
+[class*="sub-vs-"].home .vs-page .vs-glance-card p{font-size:15px;color:#51515a}
+[class*="sub-vs-"].home .vs-page .vs-glance-card b{color:#1d1d1f}
+
+/* ---------- porównanie punkt po punkcie ---------- */
+[class*="sub-vs-"].home .vs-page .vs-t2-group h3{font-size:clamp(21px,2vw,26px);font-weight:600;color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-t2-group-verdict{color:#51515a}
+[class*="sub-vs-"].home .vs-page .vs-t2-group-verdict strong{color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-t2-row,[class*="sub-vs-"].home .vs-page .vs-t2-row:last-child{border-color:rgba(0,0,0,.1)}
+[class*="sub-vs-"].home .vs-page .vs-t2-cat{color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-t2-lines{gap:12px}
+[class*="sub-vs-"].home .vs-page .vs-t2-line{background:#fff;border-color:rgba(0,0,0,.09)}
+[class*="sub-vs-"].home .vs-page .vs-t2-line.is-me{background:#f5f5f7;border-color:rgba(0,0,0,.07)}
+[class*="sub-vs-"].home .vs-page .vs-t2-line.is-me:has(.vs-t2-mark[data-v="przewaga"]){background:#eef2fd;border-color:rgba(47,98,232,.35)}
+[class*="sub-vs-"].home .vs-page .vs-t2-who{color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-t2-line p,[class*="sub-vs-"].home .vs-page .vs-t2-line.is-me p{font-size:15.5px;color:#51515a}
+[class*="sub-vs-"].home .vs-page .vs-t2-mark{background:rgba(0,0,0,.06);color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .vs-t2-mark[data-v="przewaga"]{background:#2f62e8;color:#fff}
+[class*="sub-vs-"].home .vs-page .vs-t2-cta{border-top-color:rgba(0,0,0,.1)}
+[class*="sub-vs-"].home .vs-page .vs-t2-cta p{color:#51515a}
+[class*="sub-vs-"].home .vs-page .spo-full{background:rgba(47,98,232,.1);box-shadow:none;color:#2552c9}
+[class*="sub-vs-"].home .vs-page .spo-full:hover{background:rgba(47,98,232,.17)}
+
+/* ---------- szczegóły i źródła ---------- */
+[class*="sub-vs-"].home .vs-page .vs-facts{margin-top:clamp(72px,8vw,104px)}
+[class*="sub-vs-"].home .vs-page .spo-fact{border-top-color:rgba(0,0,0,.1)}
+[class*="sub-vs-"].home .vs-page .spo-fact h4{font-size:16px;font-weight:600;color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .spo-fact p{font-size:15.5px;color:#51515a}
+[class*="sub-vs-"].home .vs-page .spo-src{color:#6e6e73}
+[class*="sub-vs-"].home .vs-page .spo-src a{background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);color:#1d1d1f}
+[class*="sub-vs-"].home .vs-page .spo-src a:hover{background:#eeeef1}
+[class*="sub-vs-"].home .vs-page .spo-link{color:#2f62e8;text-decoration-color:rgba(47,98,232,.4)}
+
+/* ---------- pytania (wygląd z jasny.css) i "Inne porównania" ---------- */
+[class*="sub-vs-"].home .vs-page .vs-faq{margin-top:clamp(96px,10vw,144px)}
+[class*="sub-vs-"].home .vs-faq .fq-lead{color:#51515a}
+[class*="sub-vs-"].home main .pj.vs-more{margin-top:0;padding-top:clamp(96px,10vw,144px);padding-bottom:clamp(96px,10vw,144px);background:#fff}
+
+@media (max-width:760px){
+  [class*="sub-vs-"].home main.st-main .vs-page .spo-wrap.wrap{padding-top:112px}
+  [class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art{gap:22px;height:88px}
+  [class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art :is(.pj-me,.pj-rv),[class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art .pj-me img{width:64px;height:64px}
+  [class*="sub-vs-"].home main.st-main .vs-page .vs-hero-art .pj-rv img{width:54px;height:54px}
+}

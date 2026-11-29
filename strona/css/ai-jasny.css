@@ -1,0 +1,65 @@
+/* Wspólny jasny styl "Świata AI" i czterech jego tekstów (body: .sub-ai.home i .sub-nowosc-....home).
+   Górę strony z logotypem bez tła daje css/podstrona-jasna.css. Karty bez gradientów, jak dziennik na stronie głównej. */
+
+/* ---------- Świat AI: wyróżniony tekst, trzy karty, "W co wierzymy" ---------- */
+.sub-ai.home .bn-page + .ai-page{margin-top:56px;padding-bottom:clamp(96px,10vw,144px)}
+
+.sub-ai.home .ai-page .ai-feat.pj-art{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;max-width:680px;min-height:0;margin:0 auto;padding:28px 32px;border-radius:24px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f;transition:background-color .25s ease}
+.sub-ai.home .ai-page .ai-feat.pj-art:hover{background:#eeeef1}
+.sub-ai.home .ai-page .ai-feat.pj-art::before,.sub-ai.home .ai-page .ai-feat.pj-art::after{content:none}
+.sub-ai.home .ai-page .pj-art > canvas{display:none}
+.sub-ai.home .ai-feat:hover .ai-feat-title,.sub-ai.home .ai-feat:hover .ai-feat-btn{transform:none}
+.sub-ai.home .ai-feat:focus-visible{outline-color:#2f62e8}
+.sub-ai.home .ai-feat-body{gap:10px}
+.sub-ai.home .ai-feat-meta{font-size:13px;color:#2552c9}
+.sub-ai.home .ai-feat-title{font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:#1d1d1f}
+.sub-ai.home .ai-feat-lead{font-size:15.5px;color:#51515a}
+.sub-ai.home .ai-feat-btn{display:inline-flex;align-items:center;justify-content:center;height:40px;min-height:40px;padding:0 22px;border:0;font-size:14.5px;color:#fff;
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.03) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(47,98,232,.84),rgba(37,84,214,.9));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px rgba(37,84,214,.28),0 10px 24px -10px rgba(47,98,232,.65)}
+.sub-ai.home .ai-feat:hover .ai-feat-btn{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(41,89,218,.88),rgba(31,73,194,.94))}
+
+.sub-ai.home .ai-grid3{gap:16px;margin-top:16px}
+.sub-ai.home .ai-doc.wt-doc{max-width:760px;margin:clamp(96px,10vw,144px) auto 0;padding:0}
+.sub-ai.home .ai-doc .wt-sec{display:block;margin:0;padding:0;border:0}
+.sub-ai.home .ai-doc .wt-sec h2{margin:0 0 32px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-align:center;color:#1d1d1f}
+.sub-ai.home .ai-doc.wt-doc .wt-sec h3{font-size:19px;color:#1d1d1f}
+.sub-ai.home .ai-doc.wt-doc .wt-sec p{font-size:16px;color:#51515a}
+.sub-ai.home .ai-doc.wt-doc{max-width:680px}
+.sub-ai.home .ai-doc.wt-doc .wt-sec>*{max-width:none}
+
+/* ---------- teksty: kolumna do czytania ---------- */
+[class*="sub-nowosc-"].home .ar{max-width:760px;padding:56px 24px 0}
+[class*="sub-nowosc-"].home .ar-by{margin:0 0 32px;font-size:13.5px;text-align:center;color:#6e6e73}
+[class*="sub-nowosc-"].home .ar-body .ar-intro{font-size:19px!important;line-height:1.6!important;color:#1d1d1f!important}
+[class*="sub-nowosc-"].home .ar-body h2{font-family:"Inter",system-ui,sans-serif;font-size:clamp(21px,2vw,26px);font-weight:600;color:#1d1d1f}
+[class*="sub-nowosc-"].home .ar-body p{font-size:16.5px;color:#51515a}
+[class*="sub-nowosc-"].home .ar-body strong{color:#1d1d1f}
+[class*="sub-nowosc-"].home .ar-body a{color:#2f62e8}
+[class*="sub-nowosc-"].home .ar-cta{justify-content:center;margin:48px 0 0}
+[class*="sub-nowosc-"].home .ar-btn{height:44px;padding:0 22px;
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.03) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(47,98,232,.84),rgba(37,84,214,.9));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px rgba(37,84,214,.28),0 10px 24px -10px rgba(47,98,232,.65)}
+[class*="sub-nowosc-"].home .ar-btn:hover{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(41,89,218,.88),rgba(31,73,194,.94))}
+[class*="sub-nowosc-"].home .ar-btn-g,[class*="sub-nowosc-"].home .ar-btn-g:hover{background:linear-gradient(180deg,rgba(255,255,255,.78),rgba(255,255,255,.36) 55%,rgba(236,239,246,.5));color:#141414;box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(0,0,0,.09),0 10px 24px -12px rgba(20,30,60,.3)}
+[class*="sub-nowosc-"].home .ar-btn-g:hover{background:#f5f5f7}
+
+/* ---------- karty tekstów ("Świat AI" i "Poczytaj dalej"): jasne, bez gradientów i okładek.
+   Kafel powtarzał tylko tytuł, który stoi też pod nim, więc go nie pokazujemy. ---------- */
+[class*="sub-nowosc-"].home .zt{padding-top:clamp(96px,10vw,144px);padding-bottom:clamp(96px,10vw,144px)}
+[class*="sub-nowosc-"].home .zt-h{margin:0 0 40px;font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-align:center;color:#1d1d1f}
+[class*="sub-nowosc-"].home .zt-grid{gap:16px}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card{gap:10px;padding:28px;border-radius:24px;background:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);color:#1d1d1f;transition:background-color .25s ease}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card:hover{background:#eeeef1}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card:focus-visible{outline-color:#2f62e8}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card .zt-art{display:none}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card .zt-meta{font-size:13px;color:#6e6e73}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card .zt-t{font-size:18px;color:#1d1d1f}
+:is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card:hover .zt-t{text-decoration:none;color:#2552c9}
+
+@media (max-width:760px){
+  .sub-ai.home .bn-page + .ai-page{margin-top:40px}
+  .sub-ai.home .ai-page .ai-feat.pj-art{padding:22px;border-radius:20px}
+  [class*="sub-nowosc-"].home .ar{padding:40px 16px 0}
+  :is(.sub-ai,[class*="sub-nowosc-"]).home main .zt-card{padding:22px;border-radius:20px}
+}

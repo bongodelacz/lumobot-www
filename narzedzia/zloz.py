@@ -157,9 +157,9 @@ def subpage(name: str, title: str, desc: str, parts: list) -> str:
         shared = ["sekcja-pojedynki", "pytania"]     # banery .pj-art z gradientem (data-pal) 1:1 jak na głównej
     # wspólne style zawsze przed własnym css strony, żeby strona mogła je doprecyzować
     css = CSS + [c for c in shared if c not in own] + own
-    jasna = name in ("cennik", "firmy", "dokumentacja", "nowosci", "porownanie", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
+    jasna = name in ("cennik", "firmy", "dokumentacja", "nowosci", "porownanie", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory", "vs-openbot", "vs-grok-bot", "vs-claude-cowork", "vs-manus", "vs-openclaw", "vs-devin", "ai", "nowosc-gotowe-znaczy-sprawdzone", "nowosc-haslo-zostaje-u-ciebie", "nowosc-zespol-nie-solista", "nowosc-twoj-plan-nasz-program")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
     if jasna:
-        css += ["naglowki", "jasny", "podstrona-jasna", "wtyczka-jasny" if name.startswith("wtyczka-") else f"{name}-jasny"]
+        css += ["naglowki", "jasny", "podstrona-jasna", "wtyczka-jasny" if name.startswith("wtyczka-") else "vs-jasny" if name.startswith("vs-") else "ai-jasny" if name == "ai" or name.startswith("nowosc-") else f"{name}-jasny"]
     links = "\n".join(f'<link rel="stylesheet" href="css/{c}.css">' for c in css)
     body = "\n".join(f"<!--#include czesci/{p}.html-->" for p in parts)
     return f"""<!doctype html>
