@@ -28,5 +28,3 @@
 
 @media (max-width:700px){.sub-firmy.home .fm-page .spo-wrap{padding-top:40px}}
 
-/* nagłówki sekcji (Kto potrzebuje licencji i dalsze) stoją w miejscu: bez przyklejania podczas przewijania */
-.sub-firmy.home .wt-doc .wt-sec>h2{position:static}

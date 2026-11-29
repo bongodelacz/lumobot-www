@@ -49,5 +49,3 @@
 .sub-cennik.home .wt-doc .wt-sec{margin-top:56px;padding-top:0;padding-bottom:0}
 .sub-cennik.home .wt-doc .wt-sec:first-child{margin-top:0}
 
-/* nagłówki sekcji (Serwery, Licencja) stoją w miejscu: bez przyklejania podczas przewijania */
-.sub-cennik.home .wt-doc .wt-sec>h2{position:static}
