@@ -1,4 +1,4 @@
-/* Jasne podstrony (Cennik, Firmy, Dokumentacja, Nowości, Porównania, Status, O nas, Wtyczki i ich podstrony, porównania vs, Świat AI i jego teksty) w stylu strony głównej: tło, czcionka i góra strony jak hero.
+/* Jasne podstrony (Funkcje, Cennik, Firmy, Dokumentacja, Nowości, Porównania, Status, O nas, Wtyczki i ich podstrony, porównania vs, Świat AI i jego teksty) w stylu strony głównej: tło, czcionka i góra strony jak hero.
    Pasek, przyciski i stopkę dają css/jasny.css i css/naglowki.css (body ma klasę "home"). */
 .sub.home{font-family:"Inter",system-ui,sans-serif}
 .sub.home main{background:#fff}

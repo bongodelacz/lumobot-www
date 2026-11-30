@@ -1,0 +1,26 @@
+/* Jasne "Funkcje" (body: .sub-funkcje.home). Układ daje css/strona-funkcje.css, górę strony css/podstrona-jasna.css.
+   Okno aplikacji i przykłady leżą na gradientowych kartach (css/aurora.css), same przykłady są jasne. */
+.sub-funkcje.home .bn-page + .shot-wrap{padding-top:56px!important}
+
+/* ---------- zrzut prawdziwego okna ---------- */
+.sub-funkcje.home .shot-cap{font-size:14px;color:#6e6e73}
+
+/* ---------- osiem funkcji: kolory na jasnym tle ---------- */
+.sub-funkcje.home .sf-features{--line:rgba(0,0,0,.09);--text:#1d1d1f;--text-2:#51515a;--text-3:#6e6e73;--accent:#2f62e8;--bg:#fff}
+.sub-funkcje.home .sf-kicker{color:#2552c9}
+.sub-funkcje.home .sf-copy .headline{font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
+.sub-funkcje.home .sf-copy>p:not(.sf-kicker){font-size:17px;color:#51515a}
+
+.sub-funkcje.home .sf-visual.au .sf-demo{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(0,0,0,.08);box-shadow:0 30px 70px -28px rgba(0,0,0,.55)}
+.sub-funkcje.home .sf-meter,.sub-funkcje.home .sf-team-line{background:rgba(0,0,0,.08)}
+.sub-funkcje.home .sf-team-row.is-lead em,.sub-funkcje.home .sf-link-mark,.sub-funkcje.home .sf-prompt,.sub-funkcje.home .sf-terminal-mark,.sub-funkcje.home .sf-commit em,.sub-funkcje.home .sf-island-input b{color:#2552c9}
+.sub-funkcje.home .sf-history i{background:#c7c7cc}
+.sub-funkcje.home .sf-history i:nth-last-child(-n+3){background:#2f62e8}
+
+/* nagłówek przykładu z płótnem: ten sam wygląd co w pozostałych przykładach (wcześniej oba napisy się zlewały) */
+.sub-funkcje.home .sf-canvas-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-bottom:var(--s5);border-bottom:1px solid var(--line);font-size:11px;line-height:1.2;letter-spacing:.09em;color:var(--text-3)}
+
+@media (max-width:760px){
+  .sub-funkcje.home .bn-page + .shot-wrap{padding-top:40px!important}
+  .sub-funkcje.home .sf-copy .headline{font-size:28px}
+}
