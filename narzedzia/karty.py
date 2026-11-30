@@ -1,7 +1,6 @@
 """Karty z gradientem, które prowadzą do innych stron LumoBota (wzór: "Inne porównania" i siatka kart OpenBota).
 
-Pisze trzy części w strona/czesci/:
-  karty-porownania.html  6 kart porównań (komponent .pj-card ze stron vs)
+Pisze części w strona/czesci/:
   karty-wtyczki.html     6 kafli podstron wtyczek (gradient z tytułem w środku)
   karty-artykuly.html    4 artykuły i dziennik zmian (gradient z tytułem w środku)
 Uruchom:  python narzedzia/karty.py, potem narzedzia/zloz.py
@@ -41,7 +40,6 @@ ARTICLES = [
 ONAS = [
     ("dokumentacja", "Dokumentacja", "Instalacja, pierwsze zadanie, zespół, modele i wtyczki", "violet", 71),
     ("nowosci", "Aktualizacje", "Dziennik zmian, od najnowszej wersji", "ocean", 72),
-    ("porownanie", "Porównania", "Czego LumoBot jeszcze nie ma i jak wypada przy innych", "lagoon", 73),
     ("status", "Status", "Wersja aplikacji i usługi, z których korzysta", "forest", 74),
     ("firmy", "Dla firm", "Licencja komercyjna od 31 grudnia 2026", "ember", 75),
     ("ai", "Świat AI", "Teksty o zasadach, na których stoi LumoBot", "rose", 76),
@@ -91,19 +89,10 @@ def tiles(title, items):
 
 
 def main():
-    pj = "\n".join(
-        f'      <a class="pj-card" href="{h}.html">\n'
-        f'        <span class="pj-art" data-pal="{pal}" data-seed="{seed}">\n'
-        f'          <span class="pj-me"><img src="img/logo.png" alt="LumoBot"></span><em>vs</em><span class="pj-rv"><img src="img/rywale/{logo}" alt="{escape(n)}"></span></span>\n'
-        f'        <span class="pj-txt"><b>LumoBot vs {escape(n)}</b><small>{escape(sub)}</small></span>\n        {ARROW}\n      </a>'
-        for h, n, logo, pal, seed, sub in RIVALS)
-    (C / "karty-porownania.html").write_text(
-        f'<section class="zt wrap" aria-label="Porównania jeden na jeden">\n  <h2 class="zt-h">Porównania jeden na jeden</h2>\n'
-        f'  <div class="pj-grid">\n{pj}\n  </div>\n</section>\n' + STYLE, encoding="utf-8", newline="\n")
     (C / "karty-wtyczki.html").write_text(tiles("Wszystkie wtyczki", [(h, t, m, p, s) for h, t, m, p, s in PLUGINS]) + STYLE, encoding="utf-8", newline="\n")
     (C / "karty-artykuly.html").write_text(tiles("Poczytaj dalej", ARTICLES) + STYLE, encoding="utf-8", newline="\n")
     (C / "karty-onas.html").write_text(tiles("Gdzie dalej", ONAS) + STYLE, encoding="utf-8", newline="\n")
-    print("zapisano karty-onas, karty-porownania, karty-wtyczki, karty-artykuly")
+    print("zapisano karty-onas, karty-wtyczki, karty-artykuly")
 
 
 if __name__ == "__main__":

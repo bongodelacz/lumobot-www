@@ -5,7 +5,7 @@
   "use strict";
 
   var path = window.location.pathname || "/";
-  if (/^\/(cennik|firmy|dokumentacja|status|porownanie|vs-[^/]+)(\/|$)/.test(path)) {
+  if (/^\/(cennik|firmy|dokumentacja|status|vs-[^/]+)(\/|$)/.test(path)) {
     return;
   }
 

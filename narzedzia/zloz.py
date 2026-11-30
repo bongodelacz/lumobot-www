@@ -1,6 +1,6 @@
 """Składa wszystkie strony LumoBota.
 - strona/index.html z strona/szablony/index.html (znaczniki <!--#include czesci/X.html-->),
-- podstrony (funkcje, porownanie, pytania, nowosci) ze wspólnego wzoru: pasek, treść z czesci/strona-X.html, stopka.
+- podstrony (funkcje, pytania, nowosci) ze wspólnego wzoru: pasek, treść z czesci/strona-X.html, stopka.
 - czesci/strona-nowosci.html powstaje sam z prawdziwego dziennika zmian LumoBota (CHANGELOG.md).
 Brakująca część strony z PAGES przerywa składanie błędem (kod wyjścia 1), żeby żadna strona nie zniknęła po cichu.
 Dziennik zmian: zmienna LUMOBOT_CHANGELOG, potem CHANGELOG.md w folderze projektu, obok niego albo w ~/Desktop/Neuro AI.
@@ -35,7 +35,6 @@ PAGES = {
     "warunki-uslug": ("Warunki świadczenia usług | LumoBot", "Najważniejsze warunki, na jakich udostępniamy usługi związane z LumoBotem.", ["vs-styl", "strona-warunki-uslug"]),
     "funkcje": ("Funkcje LumoBota", "Praca do skutku, Neuro, zespół z Liderem, wyspa i głos, własna przeglądarka i więcej.", ["vs-styl", "baner-funkcje", "strona-funkcje"]),
     "wtyczki": ("Wtyczki LumoBota", "Co podłączysz do LumoBota: połączenia z kontami, narzędzia, dostawcy AI i modele lokalne.", ["vs-styl", "strona-wtyczki", "bezpieczenstwo"]),
-    "porownanie": ("Czego LumoBot jeszcze nie ma | LumoBot", "Gdzie inni są dziś lepsi, ze źródłami, i co z tym zrobimy. Pytania o rozwój LumoBota.", ["vs-styl", "baner-rywale", "strona-porownanie", "karty-porownania"]),
     "wtyczka-google": ("Gmail i Kalendarz Google w LumoBocie", "Jak agenci LumoBota pracują z pocztą i kalendarzem Google. Logujesz się sam, agent nie zna hasła.", ["vs-styl", "strona-wtyczka-google", "karty-wtyczki"]),
     "wtyczka-notion-dysk": ("Notion i Dysk Google w LumoBocie", "Jak agenci LumoBota pracują z notatkami, dokumentami i plikami.", ["vs-styl", "strona-wtyczka-notion-dysk", "karty-wtyczki"]),
     "wtyczka-przegladarka": ("Przeglądarka agenta w LumoBocie", "Własna przeglądarka Playwright i aktualna dokumentacja dla agentów LumoBota.", ["vs-styl", "strona-wtyczka-przegladarka", "karty-wtyczki"]),
@@ -53,7 +52,7 @@ PAGES = {
     "firmy": ("LumoBot dla firm: licencja komercyjna", "Do 30 grudnia 2026 LumoBot jest za darmo także w firmie. Od 31 grudnia 2026 praca komercyjna wymaga licencji.", ["vs-styl", "baner-firmy", "strona-firmy"]),
     "status": ("Status LumoBota", "Wersja aplikacji i usługi, z których korzysta LumoBot. Aplikacja działa na twoim komputerze.", ["vs-styl", "baner-status", "strona-status"]),
     "dokumentacja": ("Dokumentacja LumoBota", "Instalacja, pierwsze zadanie, zespół z Liderem, modele, wtyczki i bezpieczeństwo.", ["vs-styl", "baner-dokumentacja", "strona-dokumentacja"]),
-    "o-nas": ("O nas | LumoBot", "Kim jesteśmy i gdzie znajdziesz dokumentację, aktualizacje, porównania i status LumoBota.", ["vs-styl", "baner-o-nas", "strona-o-nas", "karty-onas"]),
+    "o-nas": ("O nas | LumoBot", "Kim jesteśmy i gdzie znajdziesz dokumentację, aktualizacje i status LumoBota.", ["vs-styl", "baner-o-nas", "strona-o-nas", "karty-onas"]),
     "cennik": ("Cennik LumoBota: 0 zł", "LumoBot kosztuje 0 zł. Płacisz tylko za plan AI, który już masz, albo nic przy modelu lokalnym.", ["vs-styl", "baner-cennik", "strona-cennik"]),
     "nowosc-gotowe-znaczy-sprawdzone": ('Gotowe znaczy sprawdzone', 'Agent AI potrafi napisać „zrobione” po każdym zadaniu. LumoBot nie pisze tego słowa, dopóki ktoś inny niż autor nie sprawdzi wyniku.', ["vs-styl", "baner-nowosc-gotowe-znaczy-sprawdzone", "strona-nowosc-gotowe-znaczy-sprawdzone", "karty-artykuly"]),
     "nowosc-haslo-zostaje-u-ciebie": ('Agent nie musi znać twojego hasła', 'Żeby agent coś zrobił na twoim koncie, nie musi wiedzieć, jak się do niego logujesz. W LumoBocie hasło wpisujesz ty, a agent pracuje dopiero na gotowej sesji.', ["vs-styl", "baner-nowosc-haslo-zostaje-u-ciebie", "strona-nowosc-haslo-zostaje-u-ciebie", "karty-artykuly"]),
@@ -156,11 +155,11 @@ def nowosci() -> None:
 def subpage(name: str, title: str, desc: str, parts: list) -> str:
     own = [p for p in dict.fromkeys(parts + [name]) if (ROOT / "css" / f"{p}.css").exists()]
     shared = ["pytania"]                             # pytania w tym samym wyglądzie co na głównej
-    if name.startswith(("vs-", "wtyczka-", "nowosc-")) or name in ("porownanie", "nowosci", "wtyczki", "ai", "cennik", "funkcje", "firmy", "status", "dokumentacja", "o-nas"):
+    if name.startswith(("vs-", "wtyczka-", "nowosc-")) or name in ("nowosci", "wtyczki", "ai", "cennik", "funkcje", "firmy", "status", "dokumentacja", "o-nas"):
         shared = ["sekcja-pojedynki", "pytania"]     # banery .pj-art z gradientem (data-pal) 1:1 jak na głównej
     # wspólne style zawsze przed własnym css strony, żeby strona mogła je doprecyzować
     css = CSS + [c for c in shared if c not in own] + own
-    jasna = name in ("funkcje", "cennik", "firmy", "dokumentacja", "nowosci", "porownanie", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory", "vs-openbot", "vs-grok-bot", "vs-claude-cowork", "vs-manus", "vs-openclaw", "vs-devin", "ai", "nowosc-gotowe-znaczy-sprawdzone", "nowosc-haslo-zostaje-u-ciebie", "nowosc-zespol-nie-solista", "nowosc-twoj-plan-nasz-program", "regulamin", "polityka-prywatnosci", "warunki-uslug")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
+    jasna = name in ("funkcje", "cennik", "firmy", "dokumentacja", "nowosci", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory", "vs-openbot", "vs-grok-bot", "vs-claude-cowork", "vs-manus", "vs-openclaw", "vs-devin", "ai", "nowosc-gotowe-znaczy-sprawdzone", "nowosc-haslo-zostaje-u-ciebie", "nowosc-zespol-nie-solista", "nowosc-twoj-plan-nasz-program", "regulamin", "polityka-prywatnosci", "warunki-uslug")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
     if jasna:
         css += ["naglowki", "jasny", "podstrona-jasna", "wtyczka-jasny" if name.startswith("wtyczka-") else "vs-jasny" if name.startswith("vs-") else "ai-jasny" if name == "ai" or name.startswith("nowosc-") else "prawne-jasny" if name in ("regulamin", "polityka-prywatnosci", "warunki-uslug") else f"{name}-jasny"]
     links = "\n".join(f'<link rel="stylesheet" href="css/{c}.css">' for c in css)

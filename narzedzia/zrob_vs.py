@@ -219,7 +219,7 @@ def page(r):
         for o in RIVALS if o is not r)
     return f"""<section class="dark spo-section vs-page">
   <div class="wrap spo-wrap">
-    <a class="vs-crumb" href="porownanie.html">‹ Wszystkie porównania</a>
+    <a class="vs-crumb" href="./">‹ Strona główna</a>
     <div class="spo-duel vs-hero" data-pal="{r['pal']}" data-seed="{r['seed']}">{rv(r)}</div>
     <h1 class="display vs-title">LumoBot vs {n}</h1>
     <p class="vs-kicker">{e(r['kicker'])}</p>

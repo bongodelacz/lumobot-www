@@ -1,5 +1,5 @@
-"""Wstawia pytania z tresci/pytania-v14.md do stron (główna, /pytania/, /porownanie/, 6 stron vs).
-Format pliku: ## klucz (vs-openbot, porownanie, glowna, strona-pytania), linia "Lead: ...",
+"""Wstawia pytania z tresci/pytania-v14.md do stron (główna, /pytania/, 6 stron vs).
+Format pliku: ## klucz (vs-openbot, glowna, strona-pytania), linia "Lead: ...",
 #### Nazwa grupy (tylko strona-pytania), ### pytanie, pod spodem akapity odpowiedzi.
 Uruchom: python narzedzia/wstaw_pytania.py [plik.md]"""
 import html
@@ -12,8 +12,7 @@ CZ = ROOT / "strona" / "czesci"
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "tresci" / "pytania-v14.md"
 CHEV = ('<span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" '
         'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>')
-FILES = {"glowna": "pytania.html", "strona-pytania": "strona-pytania.html", "porownanie": "strona-porownanie.html",
-         "wtyczki": "strona-wtyczki.html"}
+FILES = {"glowna": "pytania.html", "strona-pytania": "strona-pytania.html", "wtyczki": "strona-wtyczki.html"}
 
 
 def esc(s):
