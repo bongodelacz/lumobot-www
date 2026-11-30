@@ -1,4 +1,4 @@
-/* Jasne "Funkcje" (body: .sub-funkcje.home). Układ daje css/strona-funkcje.css, górę strony css/podstrona-jasna.css.
+/* Jasne "Funkcje" (body: .sub-funkcje.home) i trzy wyróżnione funkcje na stronie głównej (sekcja "Poznaj LumoBot", .home .bn). Układ daje css/strona-funkcje.css, górę strony css/podstrona-jasna.css.
    Okno aplikacji i przykłady leżą na gradientowych kartach (css/aurora.css), same przykłady są jasne. */
 .sub-funkcje.home .bn-page + .shot-wrap{padding-top:56px!important}
 
@@ -6,21 +6,35 @@
 .sub-funkcje.home .shot-cap{font-size:14px;color:#6e6e73}
 
 /* ---------- osiem funkcji: kolory na jasnym tle ---------- */
-.sub-funkcje.home .sf-features{--line:rgba(0,0,0,.09);--text:#1d1d1f;--text-2:#51515a;--text-3:#6e6e73;--accent:#2f62e8;--bg:#fff}
-.sub-funkcje.home .sf-kicker{color:#2552c9}
-.sub-funkcje.home .sf-copy .headline{font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
-.sub-funkcje.home .sf-copy>p:not(.sf-kicker){font-size:17px;color:#51515a}
+:is(.sub-funkcje.home,.home .bn) .sf-features{--line:rgba(0,0,0,.09);--text:#1d1d1f;--text-2:#51515a;--text-3:#6e6e73;--accent:#2f62e8;--bg:#fff}
+:is(.sub-funkcje.home,.home .bn) .sf-kicker{color:#2552c9}
+:is(.sub-funkcje.home,.home .bn) .sf-copy .headline{font-family:"Inter",system-ui,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;color:#1d1d1f;-webkit-text-fill-color:#1d1d1f}
+:is(.sub-funkcje.home,.home .bn) .sf-copy>p:not(.sf-kicker){font-size:17px;color:#51515a}
 
-.sub-funkcje.home .sf-visual.au .sf-demo{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(0,0,0,.08);box-shadow:0 30px 70px -28px rgba(0,0,0,.55)}
-.sub-funkcje.home .sf-meter,.sub-funkcje.home .sf-team-line{background:rgba(0,0,0,.08)}
-.sub-funkcje.home .sf-team-row.is-lead em,.sub-funkcje.home .sf-link-mark,.sub-funkcje.home .sf-prompt,.sub-funkcje.home .sf-terminal-mark,.sub-funkcje.home .sf-commit em,.sub-funkcje.home .sf-island-input b{color:#2552c9}
-.sub-funkcje.home .sf-history i{background:#c7c7cc}
-.sub-funkcje.home .sf-history i:nth-last-child(-n+3){background:#2f62e8}
+:is(.sub-funkcje.home,.home .bn) .sf-visual.au .sf-demo{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(0,0,0,.08);box-shadow:0 30px 70px -28px rgba(0,0,0,.55)}
+:is(.sub-funkcje.home,.home .bn) .sf-meter,:is(.sub-funkcje.home,.home .bn) .sf-team-line{background:rgba(0,0,0,.08)}
+:is(.sub-funkcje.home,.home .bn) .sf-team-row.is-lead em,:is(.sub-funkcje.home,.home .bn) .sf-link-mark,:is(.sub-funkcje.home,.home .bn) .sf-prompt,:is(.sub-funkcje.home,.home .bn) .sf-terminal-mark,:is(.sub-funkcje.home,.home .bn) .sf-commit em,:is(.sub-funkcje.home,.home .bn) .sf-island-input b{color:#2552c9}
+:is(.sub-funkcje.home,.home .bn) .sf-history i{background:#c7c7cc}
+:is(.sub-funkcje.home,.home .bn) .sf-history i:nth-last-child(-n+3){background:#2f62e8}
 
 /* nagłówek przykładu z płótnem: ten sam wygląd co w pozostałych przykładach (wcześniej oba napisy się zlewały) */
-.sub-funkcje.home .sf-canvas-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-bottom:var(--s5);border-bottom:1px solid var(--line);font-size:11px;line-height:1.2;letter-spacing:.09em;color:var(--text-3)}
+:is(.sub-funkcje.home,.home .bn) .sf-canvas-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-bottom:var(--s5);border-bottom:1px solid var(--line);font-size:11px;line-height:1.2;letter-spacing:.09em;color:var(--text-3)}
 
 @media (max-width:760px){
   .sub-funkcje.home .bn-page + .shot-wrap{padding-top:40px!important}
-  .sub-funkcje.home .sf-copy .headline{font-size:28px}
+  :is(.sub-funkcje.home,.home .bn) .sf-copy .headline{font-size:28px}
 }
+
+/* ---------- strona główna, "Poznaj LumoBot": ciaśniejsze odstępy niż na podstronie i przycisk do wszystkich funkcji ---------- */
+.home .bn .sf-feature{padding-top:64px;padding-bottom:64px}
+.home .bn .sf-feature:first-child{padding-top:32px}
+.home .bn .sf-feature:last-child{padding-bottom:0}
+.home .bn .sf-features{padding-bottom:4px}
+.home .bn .bn-wiecej{margin:60px 16px 0;text-align:center}
+.home .bn .bn-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;box-sizing:border-box;padding:0 24px;border-radius:999px;font-size:15px;font-weight:600;line-height:1;color:#fff;text-decoration:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.03) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(47,98,232,.84),rgba(37,84,214,.9));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px rgba(37,84,214,.28),0 10px 24px -10px rgba(47,98,232,.65)}
+.home .bn .bn-btn:hover{color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 48%,rgba(255,255,255,0)),linear-gradient(180deg,rgba(41,89,218,.88),rgba(31,73,194,.94))}
+.home .bn .bn-btn:focus-visible{outline:2px solid #2f62e8;outline-offset:3px}
+.home .bn .bn-btn svg{flex:none}
+@media (max-width:760px){.home .bn .sf-feature{padding-top:40px;padding-bottom:40px}.home .bn .sf-feature:first-child{padding-top:8px}.home .bn .sf-feature:last-child{padding-bottom:0}.home .bn .bn-wiecej{margin-top:40px}}
