@@ -30,6 +30,7 @@ def find_changelog() -> Path:
 CHANGELOG = find_changelog()
 
 PAGES = {
+    "kontakt": ("Kontakt | LumoBot", "Napisz do zespołu LumoBota: pytanie, uwaga, zgłoszenie błędu albo pomysł.", ["vs-styl", "strona-kontakt"]),
     "regulamin": ("Regulamin | LumoBot", "Zasady korzystania ze strony i aplikacji LumoBot.", ["vs-styl", "strona-regulamin"]),
     "polityka-prywatnosci": ("Polityka prywatności | LumoBot", "Informacje o tym, jak podchodzimy do danych osób korzystających z LumoBota.", ["vs-styl", "strona-polityka-prywatnosci"]),
     "warunki-uslug": ("Warunki świadczenia usług | LumoBot", "Najważniejsze warunki, na jakich udostępniamy usługi związane z LumoBotem.", ["vs-styl", "strona-warunki-uslug"]),
@@ -158,7 +159,7 @@ def subpage(name: str, title: str, desc: str, parts: list) -> str:
         shared = ["sekcja-pojedynki", "pytania"]     # banery .pj-art z gradientem (data-pal) 1:1 jak na głównej
     # wspólne style zawsze przed własnym css strony, żeby strona mogła je doprecyzować
     css = CSS + [c for c in shared if c not in own] + own
-    jasna = name in ("funkcje", "cennik", "firmy", "dokumentacja", "nowosci", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory", "vs-openbot", "vs-grok-bot", "vs-claude-cowork", "vs-manus", "vs-openclaw", "vs-devin", "ai", "nowosc-gotowe-znaczy-sprawdzone", "nowosc-haslo-zostaje-u-ciebie", "nowosc-twoj-plan-nasz-program", "regulamin", "polityka-prywatnosci", "warunki-uslug")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
+    jasna = name in ("funkcje", "cennik", "firmy", "dokumentacja", "nowosci", "status", "o-nas", "wtyczka-google", "wtyczka-slack-discord", "wtyczka-notion-dysk", "wtyczki", "wtyczka-github-figma", "wtyczka-przegladarka", "wtyczka-wzory", "vs-openbot", "vs-grok-bot", "vs-claude-cowork", "vs-manus", "vs-openclaw", "vs-devin", "ai", "nowosc-gotowe-znaczy-sprawdzone", "nowosc-haslo-zostaje-u-ciebie", "nowosc-twoj-plan-nasz-program", "regulamin", "polityka-prywatnosci", "warunki-uslug", "kontakt")                      # podstrony w jasnym stylu strony głównej (pasek, przyciski, stopka)
     if jasna:
         css += ["naglowki", "jasny", "podstrona-jasna", "wtyczka-jasny" if name.startswith("wtyczka-") else "vs-jasny" if name.startswith("vs-") else "ai-jasny" if name == "ai" or name.startswith("nowosc-") else "prawne-jasny" if name in ("regulamin", "polityka-prywatnosci", "warunki-uslug") else f"{name}-jasny"]
     links = "\n".join(f'<link rel="stylesheet" href="css/{c}.css">' for c in css)

@@ -1,0 +1,66 @@
+<!-- ================= KONTAKT: formularz kontaktowy, na razie wglądowy (strona-kontakt) ================= -->
+<section class="dark spo-section vs-page bn-page" aria-labelledby="kt-h1">
+  <div class="wrap spo-wrap">
+    <div class="vs-hero-art pj-art" data-pal="ocean" data-seed="0">
+      <span class="pj-me"><img src="img/logo.png" alt="LumoBot"></span>
+    </div>
+    <div class="vs-top">
+      <a class="vs-crumb" href="./"><span aria-hidden="true">‹ </span>Strona główna</a>
+      <div class="pg-head">
+        <h1 class="display vs-title" id="kt-h1">Kontakt</h1>
+      </div>
+      <p class="vs-lead">Masz pytanie, uwagę albo pomysł? Napisz do nas, odpowiemy tak szybko, jak się da.</p>
+    </div>
+  </div>
+</section>
+<section class="kt-wrap" aria-label="Formularz kontaktowy">
+  <p class="kt-uwaga" id="ktUwaga">Wersja podglądowa. Formularz jeszcze nie wysyła wiadomości.</p>
+  <form class="kt-form" id="ktForm" action="api/kontakt" method="post" novalidate>
+    <div class="kt-row">
+      <div class="kt-field">
+        <label for="kt-imie">Imię</label>
+        <input type="text" id="kt-imie" name="imie" autocomplete="name" maxlength="80" required>
+        <p class="kt-err" id="kt-imie-err" hidden></p>
+      </div>
+      <div class="kt-field">
+        <label for="kt-email">Adres e-mail</label>
+        <input type="email" id="kt-email" name="email" autocomplete="email" maxlength="120" required>
+        <p class="kt-err" id="kt-email-err" hidden></p>
+      </div>
+    </div>
+    <div class="kt-field">
+      <label for="kt-temat">Temat</label>
+      <select id="kt-temat" name="temat" required>
+        <option value="">Wybierz temat</option>
+        <option value="pytanie">Pytanie o LumoBota</option>
+        <option value="pomoc">Pomoc techniczna</option>
+        <option value="blad">Zgłoszenie błędu</option>
+        <option value="pomysl">Pomysł lub uwaga</option>
+        <option value="firma">Licencja dla firmy</option>
+        <option value="inne">Inne</option>
+      </select>
+      <p class="kt-err" id="kt-temat-err" hidden></p>
+    </div>
+    <div class="kt-field">
+      <label for="kt-wiadomosc">Wiadomość</label>
+      <textarea id="kt-wiadomosc" name="wiadomosc" rows="7" maxlength="3000" required></textarea>
+      <p class="kt-err" id="kt-wiadomosc-err" hidden></p>
+    </div>
+    <div class="kt-hp" aria-hidden="true">
+      <label for="kt-www">Nie wypełniaj tego pola</label>
+      <input type="text" id="kt-www" name="www" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="kt-field kt-zgoda">
+      <label class="kt-check" for="kt-zgoda">
+        <input type="checkbox" id="kt-zgoda" name="zgoda" required>
+        <span>Zapoznałem się z <a href="polityka-prywatnosci.html">Polityką prywatności</a> i zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość.</span>
+      </label>
+      <p class="kt-err" id="kt-zgoda-err" hidden></p>
+    </div>
+    <div class="kt-actions">
+      <button type="submit" class="kt-btn" id="ktSend">Wyślij wiadomość</button>
+      <p class="kt-mail">Wolisz e-mail? Napisz na <a href="mailto:kontakt@lumobot.eu">kontakt@lumobot.eu</a></p>
+    </div>
+    <p class="kt-status" id="ktStatus" role="status" aria-live="polite" hidden></p>
+  </form>
+</section>
