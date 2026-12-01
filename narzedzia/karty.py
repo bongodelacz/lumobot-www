@@ -30,9 +30,8 @@ PLUGINS = [
 ]
 
 ARTICLES = [
-    ("nowosc-gotowe-znaczy-sprawdzone", "Gotowe znaczy sprawdzone", "Zasady · 18 listopada 2026", "lagoon", 41),
+    ("nowosc-gotowe-znaczy-sprawdzone", "Poznaj LumoBota. Twój zespół AI na komputerze", "Start · Wprowadzenie · 18 listopada 2026", "lagoon", 41),
     ("nowosc-haslo-zostaje-u-ciebie", "Agent nie musi znać twojego hasła", "Bezpieczeństwo · 17 listopada 2026", "rose", 42),
-    ("nowosc-zespol-nie-solista", "Jeden agent to za mało", "Jak pracujemy · 16 listopada 2026", "forest", 43),
     ("nowosc-twoj-plan-nasz-program", "Płacisz za AI raz, nie dwa razy", "Ceny · 15 listopada 2026", "ember", 44),
     ("nowosci", "Dziennik zmian", "Wszystkie wersje LumoBota", "violet", 45),
 ]

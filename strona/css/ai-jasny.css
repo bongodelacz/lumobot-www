@@ -79,3 +79,6 @@
 .sub-ai.home .ai-grid3 .ai-card-btn{gap:8px;text-decoration:none;cursor:pointer}
 .sub-ai.home .ai-grid3 .ai-card-btn svg{flex:none}
 .sub-ai.home .ai-grid3 .ai-card-btn:focus-visible{outline:2px solid #2f62e8;outline-offset:3px}
+
+/* zostały dwie mniejsze karty: dzielą szerokość po połowie, równo z wyróżnioną */
+@media (min-width:761px){.sub-ai.home .ai-page .ai-grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -205,7 +205,6 @@
 /* Okładki z strona/img/ai/ jako tła kart (wyższa szczegółowość niż .pj-art w sekcja-pojedynki.css) */
 .ai-page .pj-art.ai-cov-gotowe{background:#0e1420 url("../img/ai/gotowe-znaczy-sprawdzone.png") center 38%/cover no-repeat}
 .ai-page .pj-art.ai-cov-haslo{background:#0e1420 url("../img/ai/haslo-zostaje-u-ciebie.png") center/cover no-repeat}
-.ai-page .pj-art.ai-cov-zespol{background:#0e1420 url("../img/ai/zespol-nie-solista.png") center/cover no-repeat}
 .ai-page .pj-art.ai-cov-plan{background:#0e1420 url("../img/ai/twoj-plan-nasz-program.png") center/cover no-repeat}
 
 .ai-page .pj-art > .kf-grain{
