@@ -423,7 +423,7 @@
           <h3 class="headline">Wyspa i głos</h3>
           <p>Mały panel zostaje na pulpicie, gdy główne okno jest schowane. Mówisz po polsku, widzisz pytanie i odpowiadasz bez przerywania pracy.</p>
           <ul class="sf-points">
-            <li>Rozmowa głosowa i dyktowanie działają także offline.</li>
+            <li>Rozpoznawanie mowy działa także offline.</li>
             <li>Panel możesz schować do krawędzi.</li>
           </ul>
         </div>
@@ -440,7 +440,7 @@
         <div class="sf-copy">
           <p class="sf-kicker">Sprawdzanie</p>
           <h3 class="headline">Praca do skutku</h3>
-          <p>Agent nie wraca z półproduktem. Niezależny sprawdzający ocenia wynik, a agent poprawia go, dopóki sprawdzenie nie przejdzie.</p>
+          <p>Agent nie wraca z półproduktem. Niezależny sprawdzający ocenia wynik, a agent poprawia go, dopóki sprawdzenie nie przejdzie albo nie skończy się limit rund.</p>
           <ul class="sf-points">
             <li>Wynik ma jasny werdykt.</li>
             <li>Kolejna runda rusza automatycznie, gdy są poprawki.</li>
@@ -465,8 +465,8 @@
 <!-- ================= KURSORY: agenci razem budują stronę (sekcja-kursory) ================= -->
 <section class="ku" id="kursory" aria-labelledby="kuTitle">
   <div class="wrap">
-    <h2 class="display ku-h" id="kuTitle">Wystarczy jedno kliknięcie</h2>
-    <p class="ku-lead">Zobacz jak LumoBot rozdziela pracę między agentów, którzy równolegle realizują poszczególne zadania.</p>
+    <h2 class="display ku-h" id="kuTitle">LumoBot w praktyce</h2>
+    <p class="ku-lead">Zobacz jak LumoBot rozdziela pracę między agentów, którzy wspólnie realizują poszczególne zadania.</p>
   </div>
 
   <div class="ku-stage" id="kuStage">
@@ -654,7 +654,7 @@
     <p class="nt-lead">Każdy agent działa na osobnej przeglądarce. Działa całkowicie w tle i nie zajmuje Twojego ekranu.</p>
     <ol class="nt-grid">
       <li class="nt-cell">
-        <h3>Robi wszystko to, co człowiek</h3>
+        <h3>Robi to, co człowiek w przeglądarce</h3>
         <p>Klika, przewija i pisze znak po znaku. Wygląda jak zwykły użytkownik, a w social mediach działa w ludzkim tempie.</p>
       </li>
       <li class="nt-cell">
@@ -666,8 +666,8 @@
         <p>Wysyła wiele zdjęć, filmów lub dokumentów PDF naraz prosto z dysku, pobiera pliki i robi zrzuty ekranu.</p>
       </li>
       <li class="nt-cell">
-        <h3>Twoje hasła są bezpieczne</h3>
-        <p>Agent nie zna Twoich haseł. Logujesz się sam, przez menedżer haseł lub wtyczką, a przy Captchy dostajesz okno.</p>
+        <h3>Agent nie zna Twoich haseł</h3>
+        <p>Logujesz się sam, przez menedżer haseł lub wtyczką, a przy Captchy dostajesz okno.</p>
       </li>
       <li class="nt-cell">
         <h3>Uczy się przez pokazanie</h3>
@@ -684,15 +684,15 @@
   <div class="bz-grid">
     <div class="bz-item">
       <h3>Wszystko zostaje u Ciebie</h3>
-      <p>Pliki i projekty siedzą na Twoim dysku. LumoBot nie ma własnej chmury.</p>
+      <p>Pliki i projekty siedzą na Twoim dysku, a LumoBot nie ma własnej chmury. Treść zadania trafia do wybranego przez Ciebie dostawcy AI.</p>
     </div>
     <div class="bz-item">
       <h3>Zgoda przed ważnym krokiem</h3>
-      <p>Pyta przed wysłaniem maila, usunięciem czegoś lub zmianą kosztów.</p>
+      <p>Domyślnie pyta przed wysłaniem maila, usunięciem czegoś lub zmianą kosztów i bezpieczeństwa.</p>
     </div>
     <div class="bz-item">
       <h3>Dokładność i cofanie zmian</h3>
-      <p>Nie zmienia NIP-ów, kwot ani dat. Każdą zmianę łatwo cofniesz.</p>
+      <p>Wiernie przepisuje NIP-y, kwoty i daty, niczego w nich nie poprawia. Zadanie możesz cofnąć, a pliki wrócą do stanu sprzed pracy.</p>
     </div>
   </div>
 </section>
@@ -738,7 +738,7 @@
       <a class="pj-card" href="vs-openclaw/">
         <span class="pj-art" data-pal="ocean" data-seed="20">
           <span class="pj-me"><img src="img/logo.png" alt="LumoBot"></span><em>vs</em><span class="pj-rv"><img src="img/rywale/openclaw.svg" alt="OpenClaw"></span></span>
-        <span class="pj-txt"><b>LumoBot vs OpenClaw</b><small>Oba bez abonamentu, OpenClaw ma ponad 20 komunikatorów</small></span>
+        <span class="pj-txt"><b>LumoBot vs OpenClaw</b><small>Oba za darmo do użytku prywatnego, OpenClaw ma ponad 20 komunikatorów</small></span>
         <span class="pj-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="pj-card" href="vs-devin/">
@@ -769,7 +769,7 @@
     </div>
 
     <div class="cena-copy">
-      <h2 class="headline" id="cenaTitle">LumoBot nic nie kosztuje</h2>
+      <h2 class="headline" id="cenaTitle">Do użytku prywatnego LumoBot nic nie kosztuje</h2>
       <p class="cena-lede">Płacisz tylko za plan AI, który już masz, a z modeli lokalnych korzystaj za darmo.</p>
       <div class="hr-ctas hr-ctas-sec">
         <div class="hr-dd">
@@ -792,32 +792,32 @@
     </div>
     <div class="fq-list">
       <details class="fq-item">
-        <summary class="fq-q"><span>Czym jest Lumobot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Lumobot to aplikacja, w której agenci AI wykonują zadania na Twoim komputerze: w plikach, przeglądarce, poczcie i serwisach, a ich wynik ocenia osobny sprawdzający.</p></div>
+        <summary class="fq-q"><span>Czym jest LumoBot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="fq-a"><p>LumoBot to aplikacja, w której agenci AI wykonują zadania na Twoim komputerze: w plikach, przeglądarce, poczcie i serwisach, a ich wynik ocenia osobny sprawdzający.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Czy LumoBot ma własne AI i ile to kosztuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Nie. Lumobot nie ma własnego modelu AI – to ty podłączasz własne konto, klucz API lub model lokalny (np. Ollama, LM Studio) i płacisz bezpośrednio dostawcy AI. Sama aplikacja jest zawsze za 0 zł do użytku prywatnego i niekomercyjnego oraz za 0 zł dla firm do 30 grudnia 2026 roku (od 31 grudnia 2026 roku planowana jest licencja komercyjna, cena zostanie podana wcześniej).</p></div>
+        <div class="fq-a"><p>Nie. LumoBot nie ma własnego modelu AI – to ty podłączasz własne konto, klucz API lub model lokalny (np. Ollama, LM Studio) i płacisz bezpośrednio dostawcy AI. Sama aplikacja jest zawsze za 0 zł do użytku prywatnego i niekomercyjnego oraz za 0 zł dla firm do 30 grudnia 2026 roku (od 31 grudnia 2026 roku planowana jest licencja komercyjna, cena zostanie podana wcześniej).</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Co się stanie, gdy agent coś zepsuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Każde zadanie pracuje na osobnej gałęzi git z punktami powrotu, więc wracasz do dobrego stanu. LumoBot niczego nie publikuje sam, a sterowanie komputerem jest domyślnie wyłączone.</p></div>
+        <div class="fq-a"><p>Każde zadanie pracuje na osobnej gałęzi git z punktami powrotu, więc wracasz do dobrego stanu. Przed ryzykownymi krokami, jak usuwanie plików, agent pyta o zgodę, a sterowanie komputerem jest domyślnie wyłączone.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Czy moje pliki i hasła są bezpieczne?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Tak. Pliki zostają na Twoim dysku, a agent nigdy nie zna haseł (logujesz się sam, przez 1Password/Bitwarden lub wtyczkę, a przy Captchy dostajesz okno). Wysłanie maila, usuwanie lub zmiana kosztów/bezpieczeństwa wymaga Twojej zgody, a zadanie możesz cofnąć jednym kliknięciem.</p></div>
+        <div class="fq-a"><p>Pliki zostają na Twoim dysku, a do wybranego przez Ciebie dostawcy AI trafia treść zadania. Agent nigdy nie zna haseł (logujesz się sam, przez 1Password/Bitwarden lub wtyczkę, a przy Captchy dostajesz okno). Wysłanie maila (domyślnie), usuwanie lub zmiana kosztów i bezpieczeństwa wymaga Twojej zgody, a zadanie możesz cofnąć jednym kliknięciem.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Z jakimi modelami działa LumoBot?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Lumobot działa z 14 dostawcami i 158 modelami: Claude, ChatGPT i Codex, Gemini, Mistral, OpenRouter, Cursor, OpenCode i innymi. Lokalnie z Ollamą i LM Studio, bez klucza. Wybierasz sam.</p></div>
+        <div class="fq-a"><p>LumoBot działa z 14 dostawcami i 158 modelami: Claude, ChatGPT i Codex, Gemini, Mistral, OpenRouter, Cursor, OpenCode i innymi. Lokalnie z Ollamą i LM Studio, bez klucza. Wybierasz sam.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Jak działa zespół agentów, Tablica i Terminarz?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Prowadzący dzieli pracę między pomocników (nawet na różnych AI) i scala wynik. Tablica układa cel w kolejne kroki, Terminarz uruchamia zadania o wybranej porze lub cyklicznie, a Strażnicy reagują na zdarzenia (np. nowy film na YouTube, mail czy zmiana ceny).</p></div>
+        <div class="fq-a"><p>Prowadzący dzieli pracę między pomocników (nawet na różnych AI) i scala wynik. Tablica układa cel w kolejne kroki, Terminarz uruchamia zadania o wybranej porze lub cyklicznie, a Strażnicy reagują na zdarzenia (np. nowy film na YouTube, mail czy zmiana ceny). Agenci pracują tylko wtedy, gdy komputer z LumoBotem jest włączony.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Czy mogę mówić do LumoBota i jak działa głos?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-        <div class="fq-a"><p>Tak – Lumobot obsługuje rozmowę głosową, dyktowanie (po polsku i angielsku, także offline) oraz czytanie odpowiedzi głosami.</p></div>
+        <div class="fq-a"><p>Tak – LumoBot obsługuje rozmowę głosową, dyktowanie (po polsku i angielsku, także offline) oraz czytanie odpowiedzi głosami.</p></div>
       </details>
       <details class="fq-item">
         <summary class="fq-q"><span>Co robi Neuro?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
@@ -841,25 +841,25 @@
     <article class="dl-card dl-card--soon" data-platform="mac">
       <img class="dl-os" src="img/systemy/apple.svg" alt="" width="48" height="48">
       <h3>macOS</h3>
-      <p class="dl-status">Apple Silicon i Intel</p>
+      <p class="dl-status">Brak wersji na macOS</p>
       <span class="dl-soon" aria-disabled="true">Wkrótce</span>
     </article>
     <article class="dl-card dl-card--soon" data-platform="linux">
       <img class="dl-os" src="img/systemy/linux.svg" alt="" width="48" height="48">
       <h3>Linux</h3>
-      <p class="dl-status">.deb i AppImage</p>
+      <p class="dl-status">Brak wersji na Linuksa</p>
       <span class="dl-soon" aria-disabled="true">Wkrótce</span>
     </article>
     <article class="dl-card dl-card--soon" data-platform="ios">
       <img class="dl-os" src="img/systemy/apple.svg" alt="" width="48" height="48">
       <h3>iOS</h3>
-      <p class="dl-status">iPhone i iPad</p>
+      <p class="dl-status">Brak aplikacji na iPhone'a</p>
       <span class="dl-soon" aria-disabled="true">Wkrótce</span>
     </article>
     <article class="dl-card dl-card--soon" data-platform="android">
       <img class="dl-os" src="img/systemy/android.svg" alt="" width="48" height="48">
       <h3>Android</h3>
-      <p class="dl-status">Telefony z Androidem</p>
+      <p class="dl-status">Brak aplikacji na Androida</p>
       <span class="dl-soon" aria-disabled="true">Wkrótce</span>
     </article>
     </div>
