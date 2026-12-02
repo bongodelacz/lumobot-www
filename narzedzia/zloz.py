@@ -38,7 +38,7 @@ PAGES = {
     "wtyczki": ("Wtyczki LumoBota", "Co podłączysz do LumoBota: połączenia z kontami, narzędzia, dostawcy AI i modele lokalne.", ["vs-styl", "strona-wtyczki", "bezpieczenstwo"]),
     "wtyczka-google": ("Gmail i Kalendarz Google w LumoBocie", "Jak agenci LumoBota pracują z pocztą i kalendarzem Google. Logujesz się sam, agent nie zna hasła.", ["vs-styl", "strona-wtyczka-google", "karty-wtyczki"]),
     "wtyczka-notion-dysk": ("Notion i Dysk Google w LumoBocie", "Jak agenci LumoBota pracują z notatkami, dokumentami i plikami.", ["vs-styl", "strona-wtyczka-notion-dysk", "karty-wtyczki"]),
-    "wtyczka-przegladarka": ("Przeglądarka agenta w LumoBocie", "Własna przeglądarka Playwright i aktualna dokumentacja dla agentów LumoBota.", ["vs-styl", "strona-wtyczka-przegladarka", "karty-wtyczki"]),
+    "wtyczka-przegladarka": ("Przeglądarka agenta w LumoBocie", "Przeglądarka Playwright i aktualna dokumentacja dla agentów LumoBota.", ["vs-styl", "strona-wtyczka-przegladarka", "karty-wtyczki"]),
     "wtyczka-slack-discord": ("Slack i Discord w LumoBocie", "Jak agenci LumoBota pracują z kanałami zespołu i wiadomościami.", ["vs-styl", "strona-wtyczka-slack-discord", "karty-wtyczki"]),
     "wtyczka-github-figma": ("GitHub i Figma w LumoBocie", "Jak agenci LumoBota pracują z repozytoriami, zgłoszeniami i projektami.", ["vs-styl", "strona-wtyczka-github-figma", "karty-wtyczki"]),
     "wtyczka-wzory": ("Gotowe wzory planu w LumoBocie", "Sprawdzone przebiegi pracy, które uruchamiasz jednym kliknięciem.", ["vs-styl", "strona-wtyczka-wzory", "karty-wtyczki"]),

@@ -9,7 +9,7 @@
       <div class="pg-head">
         <h1 class="display vs-title">Slack i Discord</h1>
       </div>
-      <p class="vs-lead">Agent czyta kanały i prywatne wiadomości, mówi ci, na co trzeba odpowiedzieć, i przygotowuje odpowiedzi. Nic nie wyśle bez twojej zgody.</p>
+      <p class="vs-lead">Agent czyta kanały i prywatne wiadomości, mówi ci, na co trzeba odpowiedzieć, i przygotowuje odpowiedzi. Przed wysłaniem możesz je zatwierdzić.</p>
     </div>
     <article class="wt-doc">
 
@@ -44,7 +44,7 @@
         <h3>Projekty i dane na twoim dysku</h3>
         <p>Wszystkie projekty, pliki i ustawienia zostają w folderach na twoim komputerze. LumoBot nie ma własnej chmury i nie przesyła nam twoich danych.</p>
         <h3>Ty decydujesz, co wychodzi</h3>
-        <p>Do dostawcy AI, którego sam wybierzesz, trafia tylko treść zadania. Z modelem lokalnym, na przykład Ollama albo LM Studio, nic nie opuszcza komputera. Zanim agent coś wyśle albo opublikuje, pokazuje gotową treść i czeka na twoje „tak”.</p>
+        <p>Do dostawcy AI, którego sam wybierzesz, trafia tylko treść zadania. Z modelem lokalnym, na przykład Ollama albo LM Studio, treść zadania nie trafia do żadnego dostawcy AI. Wysłanie maila domyślnie wymaga twojego „tak”, a przy innych zadaniach możesz poprosić, żeby agent najpierw pokazał gotową treść.</p>
       </section>
 
       <section class="wt-sec">
@@ -72,13 +72,13 @@
       <div class="fq-grid">
         <div class="fq-head">
           <h2 class="title fq-title">Pytania</h2>
-          <p class="fq-lead">Logujesz się sam, agent nie zna hasła i pyta o zgodę, zanim cokolwiek wyśle.</p>
+          <p class="fq-lead">Logujesz się sam, agent nie zna hasła, a wysłanie maila domyślnie zatwierdzasz.</p>
           <a class="fq-all" href="wtyczki.html">Wszystkie wtyczki ›</a>
         </div>
         <div class="fq-list">
           <details class="fq-item">
             <summary class="fq-q"><span>Czy agent wyśle wiadomość za mnie?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-            <div class="fq-a"><p>Przygotuje treść, ale najpierw pokaże ją tobie i zapyta o zgodę. Bez twojego „tak” nic nie trafia do rozmówcy.</p></div>
+            <div class="fq-a"><p>Przygotuje treść i może ją najpierw pokazać tobie. Napisz w zadaniu, że ma poczekać na twoje „tak”, a nic nie trafi do rozmówcy bez twojej zgody.</p></div>
           </details>
           <details class="fq-item">
             <summary class="fq-q"><span>Czy agent widzi moje hasło do Discorda?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
@@ -90,7 +90,7 @@
           </details>
           <details class="fq-item">
             <summary class="fq-q"><span>Czy mogę zlecić zadanie wiadomością na Slacku?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-            <div class="fq-a"><p>Jeszcze nie. Dziś zadanie zaczynasz w aplikacji, a LumoBot pisze do ciebie, gdy skończy. Zlecanie pracy z komunikatora jest w naszych planach.</p></div>
+            <div class="fq-a"><p>Tak. Możesz napisać do swojego prywatnego bota na Slacku, Discordzie albo w Telegramie. Agent zrobi zadanie na komputerze, a wynik wróci tą samą drogą. Komputer z LumoBotem musi być wtedy włączony.</p></div>
           </details>
           <details class="fq-item">
             <summary class="fq-q"><span>Ile to kosztuje?</span><span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>

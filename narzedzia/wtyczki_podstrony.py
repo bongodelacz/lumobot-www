@@ -15,7 +15,7 @@ CHEV = ('<span class="fq-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width
 SAFE = [
     ("Hasła zostają u ciebie", "Hasła, które podajesz w LumoBocie, są zaszyfrowane na twoim komputerze. Nie trafiają do chmury ani do modelu AI. Do kont logujesz się sam w przeglądarce agenta, a agent pracuje na gotowej sesji i nie zna hasła."),
     ("Projekty i dane na twoim dysku", "Wszystkie projekty, pliki i ustawienia zostają w folderach na twoim komputerze. LumoBot nie ma własnej chmury i nie przesyła nam twoich danych."),
-    ("Ty decydujesz, co wychodzi", "Do dostawcy AI, którego sam wybierzesz, trafia tylko treść zadania. Z modelem lokalnym, na przykład Ollama albo LM Studio, nic nie opuszcza komputera. Zanim agent coś wyśle albo opublikuje, pokazuje gotową treść i czeka na twoje „tak”."),
+    ("Ty decydujesz, co wychodzi", "Do dostawcy AI, którego sam wybierzesz, trafia tylko treść zadania. Z modelem lokalnym, na przykład Ollama albo LM Studio, treść zadania nie trafia do żadnego dostawcy AI. Wysłanie maila domyślnie wymaga twojego „tak”, a przy innych zadaniach możesz poprosić, żeby agent najpierw pokazał gotową treść."),
 ]
 
 PAGES = [
@@ -23,7 +23,7 @@ PAGES = [
         "slug": "google", "pal": "rose", "seed": 31,
         "logos": [("polaczenia/gmail.svg", "Gmail"), ("polaczenia/gcal.svg", "Kalendarz Google")],
         "title": "Gmail i Kalendarz Google",
-        "lead": "Agent przegląda twoją skrzynkę i kalendarz, układa plan dnia i przygotowuje odpowiedzi. Wysyła dopiero wtedy, gdy to zatwierdzisz.",
+        "lead": "Agent przegląda twoją skrzynkę i kalendarz, układa plan dnia i przygotowuje odpowiedzi. Domyślnie wysyła dopiero wtedy, gdy to zatwierdzisz.",
         "services": [
             ("Gmail", "Agent otwiera Gmaila w swojej przeglądarce, na sesji, którą sam zalogowałeś. Czyta nowe wiadomości, wyciąga z nich sprawy do zrobienia i pisze szkice odpowiedzi. Szkic widzisz w LumoBocie, zanim cokolwiek trafi do adresata."),
             ("Kalendarz Google", "Agent sprawdza spotkania na dziś i na cały tydzień. Wyłapuje nakładające się terminy, przypomina o spotkaniach z poczty i dokłada je do planu dnia."),
@@ -44,7 +44,7 @@ PAGES = [
         "related": ["slack-discord", "wzory"],
         "faq": [
             ("Czy agent widzi moje hasło do Gmaila?", "Nie. Logujesz się sam w przeglądarce agenta, a agent pracuje na gotowej sesji. Hasła nie zna, nie prosi o nie w czacie i nie trafia ono do modelu AI."),
-            ("Czy agent wyśle maila bez mojej wiedzy?", "Nie. Przed wysłaniem pokazuje gotową treść i czeka na twoją zgodę. Możesz poprawić szkic albo go odrzucić."),
+            ("Czy agent wyśle maila bez mojej wiedzy?", "Domyślnie nie. Przed wysłaniem pokazuje gotową treść i czeka na twoją zgodę (możesz to wyłączyć). Możesz poprawić szkic albo go odrzucić."),
             ("Czy mogę dostawać przegląd skrzynki codziennie rano?", "Tak. Włącz wzór Poranny przegląd. O 08:00 agent przejrzy pocztę i spotkania, a potem ułoży plan dnia w pięciu punktach."),
             ("Czy działa też z Outlookiem i Teams?", "Tak. W tej samej grupie połączeń są Outlook, Microsoft Teams, Zoom i Calendly. Łączysz je tak samo, logując się samemu."),
             ("Ile to kosztuje?", "LumoBot kosztuje 0 zł, a połączenia są w cenie. Płacisz tylko za plan AI, który już masz, albo nic przy modelu lokalnym."),
@@ -74,7 +74,7 @@ PAGES = [
         "links": [("Notion", "https://www.notion.so"), ("Dysk Google", "https://drive.google.com")],
         "related": ["google", "wzory"],
         "faq": [
-            ("Czy agent może zmienić moje pliki bez pytania?", "Wszystko, co widzą inni albo co trafia na zewnątrz, agent najpierw ci pokazuje i czeka na zgodę. Pracę w folderze projektu na twoim dysku możesz cofnąć punktem powrotu."),
+            ("Czy agent może zmienić moje pliki bez pytania?", "To zależy od zadania. Jeśli poprosisz, agent najpierw pokaże ci zmiany i zaczeka na zgodę. Pracę w folderze projektu na twoim dysku możesz cofnąć punktem powrotu."),
             ("Co z moim hasłem do Notion?", "Agent go nie zna. Logujesz się sam w przeglądarce agenta, a agent korzysta z gotowej sesji."),
             ("Czy agent zapisze wynik pracy w Notion albo na Dysku?", "Tak. Przygotuje treść i zapisze ją w wybranym miejscu, gdy to zatwierdzisz. Wzór Tygodniowy porządek robi to co tydzień."),
             ("Jakie inne miejsca na pliki mogę podłączyć?", "Dokumenty i Arkusze Google, Dropbox, OneDrive, Microsoft 365, Airtable, Trello, Canva i WordPress. W sumie 15 połączeń w grupie Pliki i dokumenty."),
@@ -85,7 +85,7 @@ PAGES = [
         "slug": "przegladarka", "pal": "lagoon", "seed": 33,
         "logos": [("polaczenia/playwright.svg", "Przeglądarka Playwright"), ("polaczenia/context7.svg", "Dokumentacja Context7")],
         "title": "Przeglądarka i dokumentacja",
-        "lead": "Agent ma własną przeglądarkę. Wchodzi na strony, wypełnia formularze i porównuje treści, a przy kodzie sprawdza aktualną dokumentację zamiast pisać z pamięci.",
+        "lead": "Obok wbudowanej przeglądarki agent może używać Playwrighta. Wchodzi wtedy na strony, wypełnia formularze i porównuje treści, a przy kodzie sprawdza aktualną dokumentację zamiast pisać z pamięci.",
         "services": [
             ("Przeglądarka Playwright", "Pełne sterowanie prawdziwą przeglądarką: logowanie, formularze, wiele kart naraz. Działa osobno od twojej przeglądarki, więc agent nie zabiera ci ekranu. Przy pierwszym użyciu pobiera się sama."),
             ("Dokumentacja Context7", "Aktualna dokumentacja bibliotek i frameworków. Agent czyta ją przed pisaniem kodu, więc rzadziej podaje przestarzałe funkcje i przykłady."),
@@ -106,7 +106,7 @@ PAGES = [
         "related": ["github-figma", "wzory"],
         "faq": [
             ("Czy agent zna hasła do stron, na których się loguje?", "Nie. Logujesz się sam, a agent korzysta z gotowej sesji. Hasła nie zna i nie prosi o nie w czacie."),
-            ("Czy agent kliknie Zapłać bez pytania?", "Nie. Przed płatnością, wysyłką albo publikacją pokazuje, co zrobi, i czeka na twoją zgodę."),
+            ("Czy agent kliknie Zapłać bez pytania?", "To zależy od zadania. Napisz, że przed płatnością albo wysyłką ma się zatrzymać i poczekać na twoje „tak”, a wtedy tak zrobi. Wysłanie maila domyślnie wymaga zgody."),
             ("Czy przeglądarka agenta przeszkadza mi w pracy?", "Nie. Działa w tle, osobno od twojej przeglądarki. Ty dalej pracujesz na swoim ekranie."),
             ("Po co agentowi dokumentacja?", "Modele uczą się na starszych danych. Context7 daje agentowi aktualną dokumentację, więc kod pasuje do wersji biblioteki, której używasz."),
             ("Ile to kosztuje?", "LumoBot kosztuje 0 zł, a narzędzia są w cenie. Przeglądarka pobiera się sama przy pierwszym użyciu."),
@@ -116,7 +116,7 @@ PAGES = [
         "slug": "slack-discord", "pal": "violet", "seed": 34,
         "logos": [("polaczenia/slack.svg", "Slack"), ("polaczenia/discord.svg", "Discord")],
         "title": "Slack i Discord",
-        "lead": "Agent czyta kanały i prywatne wiadomości, mówi ci, na co trzeba odpowiedzieć, i przygotowuje odpowiedzi. Nic nie wyśle bez twojej zgody.",
+        "lead": "Agent czyta kanały i prywatne wiadomości, mówi ci, na co trzeba odpowiedzieć, i przygotowuje odpowiedzi. Przed wysłaniem możesz je zatwierdzić.",
         "services": [
             ("Slack", "Agent przegląda kanały zespołu i wiadomości prywatne na twojej sesji. Zbiera pytania bez odpowiedzi, streszcza długie wątki i przygotowuje szkice odpowiedzi."),
             ("Discord", "Agent czyta serwery i prywatne wiadomości, wyłapuje to, co dotyczy ciebie, i pisze zapowiedzi oraz odpowiedzi do zatwierdzenia. Na Discord LumoBot może też wysyłać ci powiadomienia o skończonych zadaniach."),
@@ -136,10 +136,10 @@ PAGES = [
         "links": [("Slack", "https://slack.com"), ("Discord", "https://discord.com")],
         "related": ["google", "wzory"],
         "faq": [
-            ("Czy agent wyśle wiadomość za mnie?", "Przygotuje treść, ale najpierw pokaże ją tobie i zapyta o zgodę. Bez twojego „tak” nic nie trafia do rozmówcy."),
+            ("Czy agent wyśle wiadomość za mnie?", "Przygotuje treść i może ją najpierw pokazać tobie. Napisz w zadaniu, że ma poczekać na twoje „tak”, a nic nie trafi do rozmówcy bez twojej zgody."),
             ("Czy agent widzi moje hasło do Discorda?", "Nie. Logujesz się sam w przeglądarce agenta, a agent korzysta z gotowej sesji."),
             ("Jakie inne komunikatory mogę podłączyć?", "Messenger, WhatsApp, Telegram i Skype. Razem ze Slackiem i Discordem to 6 komunikatorów."),
-            ("Czy mogę zlecić zadanie wiadomością na Slacku?", "Jeszcze nie. Dziś zadanie zaczynasz w aplikacji, a LumoBot pisze do ciebie, gdy skończy. Zlecanie pracy z komunikatora jest w naszych planach."),
+            ("Czy mogę zlecić zadanie wiadomością na Slacku?", "Tak. Możesz napisać do swojego prywatnego bota na Slacku, Discordzie albo w Telegramie. Agent zrobi zadanie na komputerze, a wynik wróci tą samą drogą. Komputer z LumoBotem musi być wtedy włączony."),
             ("Ile to kosztuje?", "LumoBot kosztuje 0 zł, a połączenia są w cenie."),
         ],
     },
@@ -168,7 +168,7 @@ PAGES = [
         "related": ["przegladarka", "notion-dysk"],
         "faq": [
             ("Czy agent zna mój token GitHub?", "Token wpisujesz sam w ustawieniach LumoBota. Agent z niego korzysta, ale nie prosi o niego w czacie i nie pokazuje go w rozmowie."),
-            ("Czy agent opublikuje pull request bez mojej zgody?", "Nie. Przed publikacją pokazuje treść i czeka na twoje zatwierdzenie. LumoBot niczego nie publikuje sam."),
+            ("Czy agent opublikuje pull request bez mojej zgody?", "Tylko jeśli tak zdecydujesz. Napisz w zadaniu, żeby przygotował pull request, ale go nie publikował, a po sprawdzeniu zdecydujesz sam."),
             ("Czy agent zmieni mój projekt w Figmie?", "Nie. Połączenie z Figmą służy do odczytu: układu, kolorów i komponentów. Twoja makieta zostaje bez zmian."),
             ("Co, jeśli agent zepsuje kod?", "Każde zadanie idzie na osobnej gałęzi git, a po każdej rundzie powstaje punkt powrotu. Zawsze możesz do niego wrócić."),
             ("Ile to kosztuje?", "LumoBot kosztuje 0 zł, a narzędzia są w cenie. Płacisz tylko za plan AI, który już masz."),
@@ -287,7 +287,7 @@ def page(p):
       <div class="fq-grid">
         <div class="fq-head">
           <h2 class="title fq-title">Pytania</h2>
-          <p class="fq-lead">Logujesz się sam, agent nie zna hasła i pyta o zgodę, zanim cokolwiek wyśle.</p>
+          <p class="fq-lead">Logujesz się sam, agent nie zna hasła, a wysłanie maila domyślnie zatwierdzasz.</p>
           <a class="fq-all" href="wtyczki.html">Wszystkie wtyczki ›</a>
         </div>
         <div class="fq-list">
