@@ -66,7 +66,7 @@
         <a class="dk-link" href="#dostawcy-ai">Dostawcy AI i modele</a>
         <a class="dk-link" href="#przegladarka">Własna przeglądarka</a>
         <a class="dk-link" href="#wtyczki">Wtyczki i połączenia</a>
-        <a class="dk-link" href="#harmonogram">Harmonogram</a>
+        <a class="dk-link" href="#terminarz">Terminarz</a>
         <a class="dk-link" href="#wyspa">Wyspa i rozmowa głosowa</a>
         <a class="dk-link" href="#bezpieczenstwo">Bezpieczeństwo i dane</a>
         <a class="dk-link" href="#punkty-powrotu">Punkty powrotu</a>
@@ -83,7 +83,7 @@
         <p>LumoBot to zespół agentów AI, który działa na twoim komputerze. Opisujesz cel zwykłym zdaniem, a zespół go wykonuje i sam sprawdza wynik.</p>
         <ul class="wt-dash">
           <li><strong>Praca do skutku.</strong> Niezależny sprawdzający ocenia wynik, a agent poprawia go, dopóki sprawdzenie nie przejdzie.</li>
-          <li><strong>Zespół z Liderem.</strong> Lider dzieli pracę i zleca ją właściwym agentom, a reszta pracuje równolegle.</li>
+          <li><strong>Zespół z Liderem.</strong> Lider dzieli pracę i zleca ją właściwym agentom, a potem zbiera ich wyniki w jedną odpowiedź.</li>
           <li><strong>Neuro.</strong> Mała sieć szacuje, czy cel jest w zasięgu, zanim agent ruszy z pracą.</li>
           <li><strong>Własna przeglądarka.</strong> Agent szuka, czyta strony i pobiera pliki do projektu. Twoja przeglądarka zostaje nietknięta.</li>
           <li><strong>Wyspa i głos.</strong> Mały panel na pulpicie, a w nim rozmowa głosowa po polsku.</li>
@@ -129,10 +129,10 @@
           <li>Kliknij Zaczynamy na pierwszym ekranie.</li>
           <li>Podłącz dostawcę AI i zaloguj się w kreatorze. Szczegóły są w sekcji o dostawcach AI.</li>
           <li>Napisz zadanie w czacie zwykłym zdaniem, na przykład: „Przejrzyj pocztę z dzisiaj i zrób listę spraw”.</li>
-          <li>Obserwuj pracę. Lider rozdziela zadania, a agenci pracują równolegle.</li>
+          <li>Obserwuj pracę. Lider rozdziela zadania między pomocników i zbiera ich wyniki.</li>
           <li>Przeczytaj werdykt. Gdy cel jest osiągnięty, widzisz liczbę rund, na przykład „cel osiągnięty, 2 rundy”.</li>
         </ol>
-        <p>Na pasku są zakładki: Plan, Zlecenia, Harmonogram, Neuro i Logowania. Możesz przypinać te, których używasz, a resztę schować.</p>
+        <p>W oknie są zakładki: Agenci, Tablica, Arsenał, Raport, Neuro, Terminarz, Logowania i Ustawienia. Na początku widać Agentów, Tablicę i Terminarz, a resztę włączasz plusem.</p>
         <aside class="dk-note">
           <p class="dk-note-h">Ważne</p>
           <p>Przed wysłaniem wiadomości albo publikacją agent pokazuje gotową treść i czeka na twoje „tak”.</p>
@@ -241,8 +241,8 @@ lumo web czytaj</pre>
       </section>
 
       <section class="wt-sec">
-        <h2 id="harmonogram">Harmonogram</h2>
-        <p>Harmonogram uruchamia gotowe wzory planu o wybranej godzinie. Ustawiasz godzinę i to, jak często wzór ma ruszać. Możesz też dopisać własne kroki.</p>
+        <h2 id="terminarz">Terminarz</h2>
+        <p>Terminarz uruchamia gotowe wzory planu o wybranej godzinie. Ustawiasz godzinę i to, jak często wzór ma ruszać. Możesz też dopisać własne kroki.</p>
         <ul class="wt-dash">
           <li><strong>Poranny przegląd, 08:00.</strong> Skrzynka Gmail, dzisiejsze spotkania i plan dnia w pięciu punktach.</li>
           <li><strong>Pilnowanie ceny, 09:00.</strong> Cena produktu zapisana z datą i porównanie z poprzednimi wpisami.</li>
@@ -265,7 +265,7 @@ lumo web czytaj</pre>
         <h3>Dane zostają u ciebie</h3>
         <p>LumoBot działa na twoim komputerze. Nie ma własnej chmury i nie przesyła nam twoich danych. Projekty, pliki i ustawienia zostają w folderach na twoim dysku.</p>
         <h3>Hasła</h3>
-        <p>Hasła, które podajesz w LumoBocie, są zaszyfrowane na twoim komputerze. Nie trafiają do chmury ani do modelu AI. Kod jednorazowy zawsze podajesz ty, a agent pyta o niego w rozmowie.</p>
+        <p>Hasła, które podajesz w LumoBocie, są zaszyfrowane na twoim komputerze. Nie trafiają do chmury ani do modelu AI. Kod jednorazowy podajesz sam, a agent pyta o niego w rozmowie. Jeśli zgodzisz się na samodzielne logowanie, LumoBot może go też policzyć z zapisanego klucza.</p>
         <h3>Zgoda przed wysłaniem</h3>
         <p>Zanim agent wyśle wiadomość albo coś opublikuje, pokazuje gotową treść i czeka na twoje „tak”. Zgodę na samodzielne logowanie cofasz jednym przełącznikiem, a zapisane dane usuwasz jednym kliknięciem.</p>
         <aside class="dk-note">

@@ -38,7 +38,7 @@ ARTICLES = [
 
 ONAS = [
     ("dokumentacja", "Dokumentacja", "Instalacja, pierwsze zadanie, zespół, modele i wtyczki", "violet", 71),
-    ("nowosci", "Aktualizacje", "Dziennik zmian, od najnowszej wersji", "ocean", 72),
+    ("nowosci", "Dziennik zmian", "Zmiany w każdej wersji, od najnowszej", "ocean", 72),
     ("status", "Status", "Wersja aplikacji i usługi, z których korzysta", "forest", 74),
     ("firmy", "Dla firm", "Licencja komercyjna od 31 grudnia 2026", "ember", 75),
     ("ai", "Świat AI", "Teksty o zasadach, na których stoi LumoBot", "rose", 76),
