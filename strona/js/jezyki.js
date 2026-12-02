@@ -89,6 +89,14 @@
       const now = (/[?&]lang=(\w+)/.exec(src) || [, 'pl'])[1];
       if(now !== want) ifr.setAttribute('src', 'app/index.html?lang=' + want);
     }
+    // okno aplikacji pod hero (ładowane z opóźnieniem z data-src)
+    const hero = document.getElementById('okFrame');
+    if(hero){
+      const w = code === 'pl' ? 'pl' : 'en', setL = u => u.replace(/\?(?:lang=\w+&?)?/, '?').replace(/&lang=\w+/, '').replace('?', '?lang=' + w + '&').replace(/&(#|$)/, '$1');
+      if(hero.dataset.src) hero.dataset.src = setL(hero.dataset.src);
+      const cs = hero.getAttribute('src');
+      if(cs && cs !== 'about:blank' && !new RegExp('[?&]lang=' + w + '(&|#|$)').test(cs)) hero.setAttribute('src', setL(cs));
+    }
     document.querySelectorAll('[data-jezyk-kod]').forEach(el => { el.textContent = code.toUpperCase(); });
     document.querySelectorAll('[data-lang]').forEach(el => {
       const on = el.dataset.lang === code;
