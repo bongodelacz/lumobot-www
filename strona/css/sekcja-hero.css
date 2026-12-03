@@ -115,8 +115,8 @@ html.static .hr-title,html.static .hr-lede{-webkit-mask-image:none !important;ma
 @keyframes hrLook{0%{transform:none}20%{transform:translate(-6px,-1px)}42%{transform:translate(6px,-1px)}60%{transform:none}68%{transform:scaleY(.08)}76%{transform:none}100%{transform:none}}
 .hr-lg-e{transform-origin:50% 50%}
 @media (prefers-reduced-motion:reduce){.hr-lg:hover,.hr-lg:hover .hr-lg-e{animation:none}}
-/* hasło w jednej linijce na komputerze */
-@media (min-width:900px){.hr-title{max-width:none!important;white-space:nowrap}}
+/* hasło w jednej linijce na komputerze, a gdy tłumaczenie jest dłuższe (np. hiszpański), łamie się równo na dwie */
+@media (min-width:900px){.hr-title{max-width:none!important;white-space:normal;text-wrap:balance}}
 
 /* dropdown z platformami przy "Pobierz na Windows" */
 .hr-dd{position:relative;display:inline-flex}

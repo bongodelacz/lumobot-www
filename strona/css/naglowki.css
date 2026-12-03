@@ -13,7 +13,7 @@
 
 /* hero: lekko większe */
 .hr-title,.hr-title *{font-weight:600!important}
-.hr-title{font-size:clamp(32px,3.8vw,52px)!important;line-height:1.1!important;letter-spacing:-.028em!important;max-width:960px!important}
+.hr-title{font-size:clamp(32px,3.8vw,52px)!important;line-height:1.1!important;letter-spacing:-.028em!important;max-width:min(1180px,100%)!important}
 .hr-lede{font-size:clamp(16px,1.35vw,18px)!important;font-weight:400!important;line-height:1.5!important}
 
 /* odstępy między sekcjami: jeden wspólny, nad każdą sekcją (pod nią 0), żeby nic się nie sumowało.
